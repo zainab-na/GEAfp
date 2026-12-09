@@ -1647,3 +1647,1378 @@ LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
 [2026.12.09-16.16.06:321][652]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.09-16.16.06:322][652]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
 [2026.12.09-16.16.06:367][652]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.09-16.28.07:022][712]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.12.09-16.28.07:033][712]LogContentBrowser: Creating deferred item: NewFolder
+[2026.12.09-16.28.07:048][713]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.12.09-16.28.10:238][904]LogContentBrowser: Attempting asset rename: NewFolder -> materials
+[2026.12.09-16.28.10:239][904]LogContentBrowser: End creating deferred item NewFolder
+[2026.12.09-16.28.15:658][208]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.09-16.28.15:667][208]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.09-16.28.15:712][210]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.09-16.28.19:935][464]LogContentBrowser: Attempting asset rename: NewMaterial -> wall1
+[2026.12.09-16.28.19:951][464]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.09-16.28.24:888][737]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/materials/wall1.wall1
+[2026.12.09-16.28.24:930][737]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_2
+[2026.12.09-16.28.24:942][737]LogStreaming: Display: FlushAsyncLoading(556): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.09-16.28.26:133][737]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.28.26:134][737]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.28.26:134][737]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.28.26:134][737]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.28.26:146][737]LogSlate: Took 0.001220 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.12.09-16.28.26:343][739]MaterialEditorStats: Base pass shader: 171 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.28.26:343][739]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.28.26:343][739]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.28.26:343][739]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.28.26:343][739]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.28.26:343][739]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.28.26:369][740]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.28.26:386][741]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.28.26:391][741]LogD3D12RHI: Creating RTPSO with 15 shaders (0 cached, 3 new) took 22.90 ms. Compile time 19.64 ms, link time 3.22 ms.
+[2026.12.09-16.28.53:705][ 94]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.12.09-16.28.53:708][ 94]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.050
+[2026.12.09-16.28.53:709][ 94]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/materials/wall1] ([1] browsable assets)...
+[2026.12.09-16.28.54:097][ 94]OBJ SavePackage:     Rendered thumbnail for [Material /Game/materials/wall1.wall1]
+[2026.12.09-16.28.54:097][ 94]OBJ SavePackage: Finished generating thumbnails for package [/Game/materials/wall1]
+[2026.12.09-16.28.54:098][ 94]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/materials/wall1" FILE="../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/materials/wall1_Auto3.uasset" SILENT=false AUTOSAVING=true
+[2026.12.09-16.28.54:100][ 94]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/materials/wall1_Auto3
+[2026.12.09-16.28.54:100][ 94]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/wall1_Auto3CBD0F3644BAAD619221D1986C0643575.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/materials/wall1_Auto3.uasset'
+[2026.12.09-16.28.54:103][ 94]LogFileHelpers: Auto-saving content packages took 0.395
+[2026.12.09-16.34.45:777][555]LogStreaming: Display: FlushAsyncLoading(561): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.09-16.34.45:788][555]LogInterchangeEngine: [Pending] Importing
+[2026.12.09-16.34.45:788][555]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/LOQ/OneDrive/Pictures/Screenshots/Screenshot 2026-12-09 213356.png]
+[2026.12.09-16.34.46:188][557]LogStreaming: Display: FlushAsyncLoading(562): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.09-16.34.46:227][560]LogTexture: Display: Building textures: /Game/materials/Screenshot_2026-12-09_213356.Screenshot_2026-12-09_213356 (BGRA8, 820x545 x1x1x1) (Required Memory Estimate: 16.343079 MB), EncodeSpeed: Fast
+[2026.12.09-16.34.46:263][561]LogInterchangeEngine: Display: Interchange import completed [C:/Users/LOQ/OneDrive/Pictures/Screenshots/Screenshot 2026-12-09 213356.png]
+[2026.12.09-16.34.46:269][561]LogInterchangeEngine: [Pending] Importing - Operation completed.
+[2026.12.09-16.34.46:269][561]LogInterchangeEngine: [Success] Import Done
+[2026.12.09-16.37.06:520][624]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.37.06:520][624]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.37.06:520][624]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.37.06:520][624]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.37.06:588][625]MaterialEditorStats: Base pass shader: 171 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.37.06:588][625]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.37.06:588][625]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.37.06:588][625]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.37.06:588][625]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.37.06:588][625]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.37.06:588][625]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.38.47:252][477]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.38.47:252][477]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.38.47:252][477]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.38.47:252][477]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.38.47:339][478]MaterialEditorStats: Base pass shader: 171 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.38.47:339][478]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.38.47:339][478]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.38.47:339][478]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.38.47:339][478]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.38.47:339][478]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.38.50:574][645]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.38.50:574][645]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.38.50:574][645]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.38.50:574][645]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.38.50:704][648]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.38.50:704][648]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.38.50:704][648]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.38.50:704][648]MaterialEditorStats: Shader Count: 2
+[2026.12.09-16.38.50:704][648]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.38.59:166][135]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.38.59:167][135]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.38.59:167][135]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.38.59:167][135]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.38.59:167][135]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.38.59:167][135]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.38.59:169][135]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.38.59:182][135]LogD3D12RHI: Creating RTPSO with 16 shaders (0 cached, 1 new) took 12.57 ms. Compile time 8.52 ms, link time 4.03 ms.
+[2026.12.09-16.39.01:279][238]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.39.01:279][238]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.01:279][238]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.39.01:279][238]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.01:360][240]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.39.01:360][240]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.39.01:360][240]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.39.01:360][240]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.01:360][240]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.39.01:360][240]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.05:700][472]LogEditorTransaction: Undo Move Node
+[2026.12.09-16.39.07:429][548]LogEditorTransaction: Undo Material Editor: New Expression
+[2026.12.09-16.39.07:801][548]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.12.09-16.39.09:031][548]LogUObjectHash: Compacting FUObjectHashTables data took   0.33ms
+[2026.12.09-16.39.09:183][550]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.11:902][695]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.39.11:902][695]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.11:902][695]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.39.11:902][695]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.11:904][695]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.11:982][697]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.39.11:982][697]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.39.11:982][697]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.39.11:982][697]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.11:982][697]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.39.11:982][697]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.16:418][937]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.39.16:418][937]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.16:418][937]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.39.16:418][937]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.16:527][939]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.39.16:527][939]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.39.16:527][939]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.39.16:527][939]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.16:527][939]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.39.16:527][939]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.16:869][955]LogShaderCompilers: Display: ================================================
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Total job queries 406, among them cache hits 96 (23.65%), DDC hits 230 (56.65%), Duplicates 70 (17.24%)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Tracking 240 distinct input hashes that result in 148 distinct outputs (61.67%)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: RAM used: 1.29 MiB of 819.20 MiB budget. Usage: 0.16%
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Shaders Compiled: 10
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Jobs assigned 10, completed 10 (100%)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Average time worker was idle: 585.80 s
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Time job spent in pending queue: average 0.05 s, longest 0.10 s
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Job execution time: average 1.10 s, max 2.16 s
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Job life time (pending + execution): average 1.16 s, max 2.22
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Shader code size: total 83.862 KiB, numShaders 11, average 7.623 KiB, min 3.09 KiB, max 11.241 KiB
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 5.70 s
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.10%
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Jobs were issued in 10 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Average processing rate: 1.76 jobs/sec
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Total thread time: 7.84 s
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Total thread preprocess time: 6.557 s
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Percentage time preprocessing: 83.63%
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Effective parallelization: 1.38 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.172055
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                                 FDepthOnlyPS (compiled    1 times, average 1.08 sec, max 1.08 sec, min 1.08 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    1 times, average 1.02 sec, max 1.02 sec, min 1.02 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    1 times, average 0.98 sec, max 0.98 sec, min 0.98 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.83 sec, max 0.83 sec, min 0.83 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    3 times, average 0.69 sec, max 0.90 sec, min 0.57 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 26.58% of total time (compiled    3 times, average 0.69 sec, max 0.90 sec, min 0.57 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                                 FDepthOnlyPS - 13.79% of total time (compiled    1 times, average 1.08 sec, max 1.08 sec, min 1.08 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 12.98% of total time (compiled    1 times, average 1.02 sec, max 1.02 sec, min 1.02 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                             FDebugViewModePS - 12.53% of total time (compiled    1 times, average 0.98 sec, max 0.98 sec, min 0.98 sec)
+[2026.12.09-16.39.16:871][955]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 10.54% of total time (compiled    1 times, average 0.83 sec, max 0.83 sec, min 0.83 sec)
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: === Material stats ===
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: Materials Translated:    165
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: Material Total Translate Time: 0.28 s
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: Material Translation Only: 0.10 s (38%)
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: Material Cache Hits: 6 (4%)
+[2026.12.09-16.39.16:872][955]LogShaderCompilers: Display: ================================================
+[2026.12.09-16.39.31:557][741]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.39.31:558][741]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.31:558][741]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.39.31:558][741]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.31:671][744]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.39.31:671][744]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.39.31:671][744]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.39.31:671][744]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.39.31:671][744]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.39.31:671][744]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.39.41:099][281]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.39.41:099][281]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(0)
+[2026.12.09-16.39.41:099][281]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.39.41:099][281]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.39.41:099][281]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.39.42:310][334]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.39.42:310][334]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.39.42:310][334]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(0)
+[2026.12.09-16.39.42:310][334]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.39.42:310][334]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.39.42:310][334]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: Base pass shader: 176 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(0)
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.39.42:612][350]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.39.43:267][383]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:286][385]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:307][386]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:324][387]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:343][388]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:362][389]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:381][390]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:399][391]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:419][392]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:435][393]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.39.43:438][393]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 170.37 ms. Compile time 168.66 ms, link time 1.69 ms.
+[2026.12.09-16.40.09:110][216]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.40.09:110][216]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(0)
+[2026.12.09-16.40.09:110][216]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.40.09:110][216]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.40.09:110][216]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.40.09:161][217]MaterialEditorStats: Base pass shader: 176 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.40.09:161][217]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.40.09:161][217]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.40.09:162][217]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(0)
+[2026.12.09-16.40.09:162][217]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.40.09:162][217]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.40.09:162][217]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.40.14:043][473]LogMaterial: Warning: [AssetLog] /Engine/Transient.wall1: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Texture Sample> Missing input texture
+
+[2026.12.09-16.40.14:051][473]MaterialEditorStats: Error: [SM6] (Node TextureSample) Texture Sample> Missing input texture
+[2026.12.09-16.40.15:600][548]LogMaterial: Warning: [AssetLog] /Engine/Transient.wall1: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Texture Sample> Missing input texture
+
+[2026.12.09-16.40.40:145][826]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.40.40:145][826]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.40.40:145][826]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.40.40:145][826]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.40.40:216][828]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.40.40:216][828]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.40.40:216][828]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.40.40:216][828]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.40.40:216][828]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.40.40:216][828]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.40.44:253][ 30]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.40.44:253][ 30]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.40.44:253][ 30]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.40.44:253][ 30]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.40.44:378][ 32]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.40.44:378][ 32]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.40.44:378][ 32]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.40.44:378][ 32]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.40.44:378][ 32]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.40.44:378][ 32]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.40.46:565][144]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.40.46:565][144]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.40.46:565][144]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.40.46:565][144]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.40.46:674][147]MaterialEditorStats: Base pass shader: 173 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 1
+Sampler Limit: 32
+
+[2026.12.09-16.40.46:675][147]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: Resources Used: 4
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.40.46:675][147]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.40.46:675][147]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.12.09-16.40.46:675][147]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.40.46:675][147]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.09-16.40.48:557][246]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.40.48:557][246]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.40.48:557][246]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.40.48:557][246]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.40.48:557][246]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.40.49:501][292]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.40.49:501][292]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.40.49:501][292]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.40.49:501][292]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.40.49:501][292]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.40.49:501][292]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.40.50:016][319]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.40.50:867][362]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:885][363]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:902][364]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:922][365]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:941][366]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:960][368]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:978][368]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.50:996][370]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.40.51:001][370]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 134.35 ms. Compile time 131.84 ms, link time 2.48 ms.
+[2026.12.09-16.41.03:582][ 35]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.03:582][ 35]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.03:582][ 35]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.03:582][ 35]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.41.03:583][ 35]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.03:704][ 37]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.03:704][ 37]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.03:704][ 37]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.03:704][ 37]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.03:704][ 37]MaterialEditorStats: Shader Count: 2
+[2026.12.09-16.41.03:704][ 37]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.04:430][ 75]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.04:430][ 75]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.41.04:430][ 75]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.04:430][ 75]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.04:430][ 75]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.41.04:430][ 75]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: Base pass shader: 177 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.41.04:635][ 86]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.05:391][124]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:411][125]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:428][126]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:447][128]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:466][128]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:485][130]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:503][131]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:522][132]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.05:525][132]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 133.42 ms. Compile time 131.43 ms, link time 1.97 ms.
+[2026.12.09-16.41.07:408][229]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.07:408][229]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.07:408][229]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.07:408][229]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.41.07:408][229]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.07:545][231]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.07:545][231]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.07:545][231]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.07:545][231]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.07:545][231]MaterialEditorStats: Shader Count: 2
+[2026.12.09-16.41.07:546][231]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.08:190][265]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.08:190][265]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.41.08:190][265]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.08:190][265]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.08:190][265]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.41.08:190][265]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: Base pass shader: 177 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.41.08:397][276]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.09:036][308]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.09:055][309]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.09:073][310]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.09:091][312]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.09:110][313]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.09:130][314]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.09:146][315]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 109.83 ms. Compile time 107.17 ms, link time 2.64 ms.
+[2026.12.09-16.41.11:237][424]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.11:237][424]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.11:237][424]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.11:237][424]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.41.11:237][424]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.11:377][426]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.11:377][426]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.11:377][426]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.11:377][426]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.11:377][426]MaterialEditorStats: Shader Count: 2
+[2026.12.09-16.41.11:377][426]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.11:948][457]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.11:948][457]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.41.11:948][457]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.11:948][457]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.11:948][457]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.41.11:948][457]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: Base pass shader: 177 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.41.12:156][468]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.12:806][500]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:826][501]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:843][502]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:863][504]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:883][505]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:902][506]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:921][507]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:940][508]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.12:949][508]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 143.00 ms. Compile time 141.09 ms, link time 1.88 ms.
+[2026.12.09-16.41.14:893][608]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.14:893][608]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.14:894][608]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.14:894][608]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.41.14:894][608]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.41.15:035][610]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.24:307][103]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.41.24:307][103]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.24:307][103]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.41.24:307][103]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.41.24:307][103]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.25:056][141]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.25:056][141]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.41.25:056][141]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.25:056][141]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.41.25:056][141]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.41.25:056][141]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.25:545][167]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.41.25:545][167]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.41.25:546][167]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.41.25:546][167]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.41.25:546][167]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.41.25:546][167]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.41.25:546][167]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.41.26:204][200]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:223][201]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:242][202]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:260][203]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:279][205]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:298][205]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:316][207]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:336][208]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.41.26:353][208]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 148.81 ms. Compile time 146.52 ms, link time 2.27 ms.
+[2026.12.09-16.42.03:569][154]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.42.03:570][154]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.42.03:570][154]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.42.03:570][154]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.42.03:570][154]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.42.03:733][156]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.42.03:734][156]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.42.03:734][156]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.42.03:734][156]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.42.03:734][156]MaterialEditorStats: Shader Count: 2
+[2026.12.09-16.42.03:734][156]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.42.05:209][233]MaterialEditorStats: Base pass shader: 177 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.42.05:210][233]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.42.05:210][233]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.42.05:210][233]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.42.05:210][233]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.42.05:210][233]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.42.05:210][233]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.42.05:854][264]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:869][265]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:889][266]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:907][267]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:926][269]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:943][270]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:962][271]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.05:979][272]LogD3D12RHI: Creating RTPSO with 17 shaders (0 cached, 1 new) took 125.33 ms. Compile time 123.43 ms, link time 1.88 ms.
+[2026.12.09-16.42.13:287][643]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.42.13:287][643]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.42.13:287][643]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.42.13:287][643]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.42.13:287][643]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.42.13:423][645]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.42.16:881][830]LogShaderCompilers: Display: ================================================
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Total job queries 566, among them cache hits 223 (39.40%), DDC hits 231 (40.81%), Duplicates 70 (12.37%)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Tracking 273 distinct input hashes that result in 176 distinct outputs (64.47%)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: RAM used: 1.47 MiB of 819.20 MiB budget. Usage: 0.18%
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Shaders Compiled: 42
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Jobs assigned 42, completed 42 (100%)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Average time worker was idle: 131.93 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.11 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Job execution time: average 1.12 s, max 2.16 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Job life time (pending + execution): average 1.18 s, max 2.22
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Shader code size: total 334.343 KiB, numShaders 43, average 7.775 KiB, min 3.09 KiB, max 11.547 KiB
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 20.49 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.09%
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Jobs were issued in 42 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Average processing rate: 2.05 jobs/sec
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Total thread time: 36.965 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Total thread preprocess time: 9.904 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Percentage time preprocessing: 26.79%
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Effective parallelization: 1.80 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.225544
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    8 times, average 1.50 sec, max 1.75 sec, min 1.02 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                                 FDepthOnlyPS (compiled    1 times, average 1.08 sec, max 1.08 sec, min 1.08 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    1 times, average 0.98 sec, max 0.98 sec, min 0.98 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    1 times, average 0.83 sec, max 0.83 sec, min 0.83 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled   13 times, average 0.81 sec, max 1.05 sec, min 0.57 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 32.38% of total time (compiled    8 times, average 1.50 sec, max 1.75 sec, min 1.02 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 28.41% of total time (compiled   13 times, average 0.81 sec, max 1.05 sec, min 0.57 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                                 FLumenCardPS - 13.36% of total time (compiled    8 times, average 0.62 sec, max 0.74 sec, min 0.39 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 12.10% of total time (compiled    7 times, average 0.64 sec, max 0.74 sec, min 0.47 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display:                                                 FLumenCardVS - 3.50% of total time (compiled    2 times, average 0.65 sec, max 0.65 sec, min 0.65 sec)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: === Material stats ===
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Materials Translated:    201
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Material Total Translate Time: 0.29 s
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Material Translation Only: 0.11 s (38%)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.09-16.42.16:882][830]LogShaderCompilers: Display: Material Cache Hits: 6 (3%)
+[2026.12.09-16.42.16:883][830]LogShaderCompilers: Display: ================================================
+[2026.12.09-16.42.20:217][  9]LogMaterialEditor: Saving and Compiling material wall1
+[2026.12.09-16.42.20:363][  9]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.12.09-16.42.22:074][  9]LogUObjectHash: Compacting FUObjectHashTables data took   0.31ms
+[2026.12.09-16.42.22:095][  9]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-16.42.22:174][  9]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/materials/wall1] ([1] browsable assets)...
+[2026.12.09-16.42.22:195][  9]OBJ SavePackage:     Rendered thumbnail for [Material /Game/materials/wall1.wall1]
+[2026.12.09-16.42.22:195][  9]OBJ SavePackage: Finished generating thumbnails for package [/Game/materials/wall1]
+[2026.12.09-16.42.22:195][  9]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/materials/wall1" FILE="../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/materials/wall1.uasset" SILENT=true
+[2026.12.09-16.42.22:200][  9]LogSavePackage: Moving output files for package: /Game/materials/wall1
+[2026.12.09-16.42.22:200][  9]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/wall11AA136C34D3B5F40E068B6901185A0C8.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/materials/wall1.uasset'
+[2026.12.09-16.42.22:219][  9]LogFileHelpers: InternalPromptForCheckoutAndSave took 123.956 ms (total: 304.600 ms)
+[2026.12.09-16.42.22:306][  9]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.09-16.42.22:307][  9]LogContentValidation: Enabled validators:
+[2026.12.09-16.42.22:307][  9]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-16.42.22:307][  9]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-16.42.22:307][  9]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-16.42.22:307][  9]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-16.42.22:307][  9]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-16.42.22:307][  9]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-16.42.22:307][  9]AssetCheck: /Game/materials/wall1 Validating asset
+[2026.12.09-16.42.22:339][  9]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.09-16.42.22:374][ 11]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.42.24:526][117]LogSlate: Window 'wall1' being destroyed
+[2026.12.09-16.42.24:547][117]LogSlate: Window 'wall1' being destroyed
+[2026.12.09-16.42.24:595][117]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-16.42.24:602][117]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-16.42.24:663][117]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2026.12.09-16.42.31:618][471]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2026.12.09-16.42.43:923][134]LogContentBrowser: Deferred new asset file creation: wall1_Inst
+[2026.12.09-16.42.43:933][134]LogContentBrowser: Creating deferred item: wall1_Inst
+[2026.12.09-16.42.43:950][135]LogContentBrowser: Renaming the item being created (Deferred Item: wall1_Inst).
+[2026.12.09-16.42.45:444][218]LogContentBrowser: Attempting asset rename: wall1_Inst -> wall1_Inst
+[2026.12.09-16.42.45:445][218]LogContentBrowser: End creating deferred item wall1_Inst
+[2026.12.09-16.42.47:177][304]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/materials/wall1_Inst.wall1_Inst
+[2026.12.09-16.42.47:182][304]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_3
+[2026.12.09-16.43.32:915][707]LogSlate: Window 'wall1_Inst' being destroyed
+[2026.12.09-16.43.32:924][707]LogSlate: Window 'wall1_Inst' being destroyed
+[2026.12.09-16.43.32:987][707]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.12.09-16.43.33:117][707]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2026.12.09-16.43.33:152][707]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-16.43.33:152][707]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-16.43.33:218][708]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.12.09-16.43.45:023][368]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/materials/wall1.wall1
+[2026.12.09-16.43.45:029][368]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_4
+[2026.12.09-16.43.45:862][368]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.43.45:862][368]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.43.45:862][368]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.43.45:862][368]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.43.45:862][368]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: Shader Count: 5
+[2026.12.09-16.43.45:995][370]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.43.46:047][371]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.09:984][654]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.44.09:984][654]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.09:984][654]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.44.09:984][654]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.44.09:984][654]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.09:986][654]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.11:132][713]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.44.11:132][713]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.44.11:132][713]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.11:132][713]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.44.11:132][713]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.44.11:132][713]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: Base pass vertex shader: 155 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: User interpolators: 4/4 Scalars (1/4 Vectors) (TexCoords: 4, Custom: 0)
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.44.11:339][724]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.11:993][757]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:016][758]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:037][759]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:061][760]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:081][761]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:099][762]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:115][763]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:133][764]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.12:136][764]LogD3D12RHI: Creating RTPSO with 18 shaders (0 cached, 1 new) took 142.77 ms. Compile time 141.12 ms, link time 1.63 ms.
+[2026.12.09-16.44.19:161][137]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_0: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureCoordinate) Only 8 texture coordinate sets can be used by this feature level, currently using 11
+
+[2026.12.09-16.44.19:214][140]MaterialEditorStats: Error: [SM6] (Node TextureCoordinate) Only 8 texture coordinate sets can be used by this feature level, currently using 11
+[2026.12.09-16.44.24:674][430]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.44.24:674][430]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.24:674][430]MaterialEditorStats: User interpolators: 12/12 Scalars (3/4 Vectors) (TexCoords: 12, Custom: 0)
+[2026.12.09-16.44.24:674][430]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.44.24:674][430]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.25:439][469]MaterialEditorStats: Base pass vertex shader: 166 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.44.25:439][469]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.44.25:439][469]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.25:439][469]MaterialEditorStats: User interpolators: 12/12 Scalars (3/4 Vectors) (TexCoords: 12, Custom: 0)
+[2026.12.09-16.44.25:439][469]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.44.25:439][469]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: Base pass vertex shader: 166 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: User interpolators: 12/12 Scalars (3/4 Vectors) (TexCoords: 12, Custom: 0)
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.44.25:738][485]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.26:355][513]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:391][514]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:417][515]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:439][516]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:460][517]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:476][518]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:494][519]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:513][520]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.26:532][521]LogD3D12RHI: Creating RTPSO with 18 shaders (0 cached, 1 new) took 176.47 ms. Compile time 174.28 ms, link time 2.15 ms.
+[2026.12.09-16.44.30:908][754]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.09-16.44.30:908][754]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.30:908][754]MaterialEditorStats: User interpolators: 10/12 Scalars (3/4 Vectors) (TexCoords: 10, Custom: 0)
+[2026.12.09-16.44.30:908][754]MaterialEditorStats: Shader Count: 0
+[2026.12.09-16.44.30:908][754]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.31:639][790]MaterialEditorStats: Base pass vertex shader: 164 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.44.31:639][790]MaterialEditorStats: Texture samplers: 1/16
+[2026.12.09-16.44.31:639][790]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.31:639][790]MaterialEditorStats: User interpolators: 10/12 Scalars (3/4 Vectors) (TexCoords: 10, Custom: 0)
+[2026.12.09-16.44.31:639][790]MaterialEditorStats: Shader Count: 3
+[2026.12.09-16.44.31:639][790]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: Base pass vertex shader: 164 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: User interpolators: 10/12 Scalars (3/4 Vectors) (TexCoords: 10, Custom: 0)
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: Shader Count: 4
+[2026.12.09-16.44.31:952][807]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.12.09-16.44.32:597][838]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:616][839]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:637][840]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:654][841]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:676][842]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:692][843]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:712][845]LogRenderer: Using fallback RTPSO
+[2026.12.09-16.44.32:723][845]LogD3D12RHI: Creating RTPSO with 18 shaders (0 cached, 1 new) took 125.26 ms. Compile time 123.76 ms, link time 1.47 ms.
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: ================================================
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Total job queries 623, among them cache hits 259 (41.57%), DDC hits 233 (37.40%), Duplicates 71 (11.40%)
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Tracking 293 distinct input hashes that result in 192 distinct outputs (65.53%)
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: RAM used: 1.59 MiB of 819.20 MiB budget. Usage: 0.19%
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Shaders Compiled: 60
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Jobs assigned 60, completed 60 (100%)
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Average time worker was idle: 101.75 s
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Time job spent in pending queue: average 0.07 s, longest 0.11 s
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Job execution time: average 1.10 s, max 2.16 s
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Job life time (pending + execution): average 1.17 s, max 2.22
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Shader code size: total 489.396 KiB, numShaders 61, average 8.022 KiB, min 3.09 KiB, max 13.405 KiB
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 27.18 s
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.08%
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Jobs were issued in 60 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Average processing rate: 2.21 jobs/sec
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Total thread time: 52.873 s
+[2026.12.09-16.45.16:885][402]LogShaderCompilers: Display: Total thread preprocess time: 11.053 s
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Percentage time preprocessing: 20.90%
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Effective parallelization: 1.95 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.243145
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   11 times, average 1.50 sec, max 1.75 sec, min 1.02 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    2 times, average 1.12 sec, max 1.25 sec, min 0.98 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                                 FDepthOnlyPS (compiled    1 times, average 1.08 sec, max 1.08 sec, min 1.08 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    2 times, average 0.87 sec, max 0.91 sec, min 0.83 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled   16 times, average 0.83 sec, max 1.05 sec, min 0.57 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 31.18% of total time (compiled   11 times, average 1.50 sec, max 1.75 sec, min 1.02 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 25.01% of total time (compiled   16 times, average 0.83 sec, max 1.05 sec, min 0.57 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                                 FLumenCardPS - 13.16% of total time (compiled   11 times, average 0.63 sec, max 0.74 sec, min 0.39 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 12.31% of total time (compiled   10 times, average 0.65 sec, max 0.74 sec, min 0.47 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display:                                                 FLumenCardVS - 6.12% of total time (compiled    5 times, average 0.65 sec, max 0.66 sec, min 0.64 sec)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: === Material stats ===
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Materials Translated:    212
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Material Total Translate Time: 0.29 s
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Material Translation Only: 0.11 s (39%)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: Material Cache Hits: 6 (3%)
+[2026.12.09-16.45.16:886][402]LogShaderCompilers: Display: ================================================
+[2026.12.09-16.45.26:557][915]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/materials/wall1_Inst.wall1_Inst
+[2026.12.09-16.45.26:560][915]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2026.12.09-16.46.03:833][834]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-16.46.04:050][834]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/VE/GJSN84858I4OXWJU1NRK4V
+[2026.12.09-16.46.04:051][834]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/GJSN84858I4OXWJU1NRK4V5F9E84DE40AE143562BB4A83EF535777.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/VE/GJSN84858I4OXWJU1NRK4V.uasset'
+[2026.12.09-16.46.04:074][834]LogFileHelpers: InternalPromptForCheckoutAndSave took 241.144 ms (total: 545.744 ms)
+[2026.12.09-16.46.04:165][834]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.09-16.46.04:165][834]LogContentValidation: Enabled validators:
+[2026.12.09-16.46.04:165][834]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-16.46.04:165][834]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-16.46.04:165][834]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-16.46.04:165][834]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-16.46.04:165][834]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-16.46.04:165][834]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-16.46.04:165][834]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.09-16.46.09:595][145]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2026.12.09-16.46.09:597][145]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.080
+[2026.12.09-16.46.09:597][145]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/assets/Catenary_029_Catenary_001] ([1] browsable assets)...
+[2026.12.09-16.46.09:597][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/assets/Catenary_029_Catenary_001]
+[2026.12.09-16.46.09:604][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/assets/Catenary_029_Catenary_001_Auto4
+[2026.12.09-16.46.09:604][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Catenary_029_Catenary_001_Auto49468AD594132B8F6904B3DA3995C0869.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/assets/Catenary_029_Catenary_001_Auto4.uasset'
+[2026.12.09-16.46.09:605][145]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/assets/Catenary_029_Catenary_002] ([1] browsable assets)...
+[2026.12.09-16.46.09:605][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/assets/Catenary_029_Catenary_002]
+[2026.12.09-16.46.09:611][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/assets/Catenary_029_Catenary_002_Auto4
+[2026.12.09-16.46.09:611][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Catenary_029_Catenary_002_Auto434A87DCB467375758F4FA9B5CA991C5D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/assets/Catenary_029_Catenary_002_Auto4.uasset'
+[2026.12.09-16.46.09:612][145]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/assets/Catenary_029_Catenary_003] ([1] browsable assets)...
+[2026.12.09-16.46.09:612][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/assets/Catenary_029_Catenary_003]
+[2026.12.09-16.46.09:619][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/assets/Catenary_029_Catenary_003_Auto4
+[2026.12.09-16.46.09:619][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Catenary_029_Catenary_003_Auto4D731A52941FF7C6EC6D9C08A8D8861EB.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/assets/Catenary_029_Catenary_003_Auto4.uasset'
+[2026.12.09-16.46.09:621][145]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/assets/Catenary_029_Catenary_004] ([1] browsable assets)...
+[2026.12.09-16.46.09:621][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/assets/Catenary_029_Catenary_004]
+[2026.12.09-16.46.09:627][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/assets/Catenary_029_Catenary_004_Auto4
+[2026.12.09-16.46.09:627][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Catenary_029_Catenary_004_Auto4EB916BF947493BE6B4EA8AA3D0F0EB0D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/assets/Catenary_029_Catenary_004_Auto4.uasset'
+[2026.12.09-16.46.09:628][145]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/assets/Catenary_029_Catenary_005] ([1] browsable assets)...
+[2026.12.09-16.46.09:628][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/assets/Catenary_029_Catenary_005]
+[2026.12.09-16.46.09:633][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/assets/Catenary_029_Catenary_005_Auto4
+[2026.12.09-16.46.09:633][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Catenary_029_Catenary_005_Auto41A48EF5940FEBC7FAF42C6872DF91DD4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/assets/Catenary_029_Catenary_005_Auto4.uasset'
+[2026.12.09-16.46.09:635][145]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/assets/Catenary_029_Catenary_006] ([1] browsable assets)...
+[2026.12.09-16.46.09:635][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/assets/Catenary_029_Catenary_006]
+[2026.12.09-16.46.09:641][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/assets/Catenary_029_Catenary_006_Auto4
+[2026.12.09-16.46.09:641][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Catenary_029_Catenary_006_Auto4342782BF4D5CD867204E91B80C047C90.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/assets/Catenary_029_Catenary_006_Auto4.uasset'
+[2026.12.09-16.46.09:644][145]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/materials/Screenshot_2026-12-09_213356] ([1] browsable assets)...
+[2026.12.09-16.46.09:646][145]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/materials/Screenshot_2026-12-09_213356.Screenshot_2026-12-09_213356]
+[2026.12.09-16.46.09:647][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/materials/Screenshot_2026-12-09_213356]
+[2026.12.09-16.46.09:651][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/materials/Screenshot_2026-12-09_213356_Auto4
+[2026.12.09-16.46.09:651][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Screenshot_2026-12-09_213356_AutF9C95E9B463AC3FA28E5B0A3E3B5D5E5.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/materials/Screenshot_2026-12-09_213356_Auto4.uasset'
+[2026.12.09-16.46.09:652][145]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/materials/wall1_Inst] ([1] browsable assets)...
+[2026.12.09-16.46.09:715][145]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/materials/wall1_Inst.wall1_Inst]
+[2026.12.09-16.46.09:715][145]OBJ SavePackage: Finished generating thumbnails for package [/Game/materials/wall1_Inst]
+[2026.12.09-16.46.09:748][145]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.09-16.46.09:775][145]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2026.12.09-16.46.09:779][145]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/materials/wall1_Inst_Auto4
+[2026.12.09-16.46.09:779][145]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/wall1_Inst_Auto4888AC62644FE862EA723BFBE33916BBF.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Autosaves/Game/materials/wall1_Inst_Auto4.uasset'
+[2026.12.09-16.46.09:780][145]LogFileHelpers: Auto-saving content packages took 0.184
+[2026.12.09-16.49.10:316][107]Cmd: DELETE
+[2026.12.09-16.49.10:316][107]Cmd: ACTOR DELETE
+[2026.12.09-16.49.10:328][107]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.09-16.49.10:355][107]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2026.12.09-16.49.10:360][107]LogEditorActor: Deleted 1 Actors (0.043 secs)
+[2026.12.09-16.50.24:139][332]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-16.50.24:274][332]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.12.09-16.50.24:301][332]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.09-16.50.24:321][332]LogUObjectHash: Compacting FUObjectHashTables data took   0.32ms
+[2026.12.09-16.50.24:332][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/2L/9B4XK4I98G1EG2XDB71NEI
+[2026.12.09-16.50.24:333][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9B4XK4I98G1EG2XDB71NEIBA66FA2E48B590FB7650EEA4B3A1705A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/2L/9B4XK4I98G1EG2XDB71NEI.uasset'
+[2026.12.09-16.50.24:339][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/CF/IDHXR0YYB9ACCDTU9VR4DM
+[2026.12.09-16.50.24:340][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/IDHXR0YYB9ACCDTU9VR4DM31D96BF949F0BEBCE17536B7C236D727.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/CF/IDHXR0YYB9ACCDTU9VR4DM.uasset'
+[2026.12.09-16.50.24:344][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/HS/856BO5B6AWY8VU11FH7VZW
+[2026.12.09-16.50.24:345][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/856BO5B6AWY8VU11FH7VZW6E7042E34F4B0A1C2A566281DF361104.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/HS/856BO5B6AWY8VU11FH7VZW.uasset'
+[2026.12.09-16.50.24:349][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/TX/DZGX1NAQERZHKB6G71XMNB
+[2026.12.09-16.50.24:350][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/DZGX1NAQERZHKB6G71XMNBF225048144C32AB7562859A0851DC3D1.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/TX/DZGX1NAQERZHKB6G71XMNB.uasset'
+[2026.12.09-16.50.24:354][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/XU/89TG1BBNSBQ9NCV8NK170K
+[2026.12.09-16.50.24:354][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/89TG1BBNSBQ9NCV8NK170K330273F540A7EAAC27595BA44BB5B61D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/XU/89TG1BBNSBQ9NCV8NK170K.uasset'
+[2026.12.09-16.50.24:358][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/2V/TTYJJ0KLYXMYQPCEYAJAAD
+[2026.12.09-16.50.24:359][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/TTYJJ0KLYXMYQPCEYAJAADF895570344904636597C599DC1942C44.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/2V/TTYJJ0KLYXMYQPCEYAJAAD.uasset'
+[2026.12.09-16.50.24:362][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/4U/NKH8QAPF261ZCXUIMLTI49
+[2026.12.09-16.50.24:363][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/NKH8QAPF261ZCXUIMLTI49ADD778814701011D17F81B98B43708CE.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/4U/NKH8QAPF261ZCXUIMLTI49.uasset'
+[2026.12.09-16.50.24:366][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/9P/LN4C0PLZ1VF1NXOROA4T6C
+[2026.12.09-16.50.24:367][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/LN4C0PLZ1VF1NXOROA4T6C7841179947C4A2D947B9C98B0E6B93DF.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/9P/LN4C0PLZ1VF1NXOROA4T6C.uasset'
+[2026.12.09-16.50.24:371][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/9R/TYWU1ZTA2ECAMTNQAAJAGJ
+[2026.12.09-16.50.24:372][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/TYWU1ZTA2ECAMTNQAAJAGJ239136324A3D99A9A09E77984B374B17.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/9R/TYWU1ZTA2ECAMTNQAAJAGJ.uasset'
+[2026.12.09-16.50.24:375][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/AV/4JX4SIPGACY1STGBID3NHQ
+[2026.12.09-16.50.24:375][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/4JX4SIPGACY1STGBID3NHQ829D73D0440CD059EDC4A39246DC2798.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/AV/4JX4SIPGACY1STGBID3NHQ.uasset'
+[2026.12.09-16.50.24:378][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/F3/O4X31094SSP0UTBKOP17TH
+[2026.12.09-16.50.24:379][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/O4X31094SSP0UTBKOP17TH2E1C9C194AFE15DACE36C4BCA2466D29.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/F3/O4X31094SSP0UTBKOP17TH.uasset'
+[2026.12.09-16.50.24:382][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/JT/SWQMSAIAMSBF0O14H4OYHM
+[2026.12.09-16.50.24:383][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SWQMSAIAMSBF0O14H4OYHM6D3A83CE41208BFF87A700806E4F456A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/JT/SWQMSAIAMSBF0O14H4OYHM.uasset'
+[2026.12.09-16.50.24:387][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/LF/R5DYVBX89FLC1UPEI2TWCL
+[2026.12.09-16.50.24:388][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/R5DYVBX89FLC1UPEI2TWCLF4E890684A30F797CABAD89DC6FCF182.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/LF/R5DYVBX89FLC1UPEI2TWCL.uasset'
+[2026.12.09-16.50.24:392][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/M0/XDO4T1D9VVNJMCGEA7HPDI
+[2026.12.09-16.50.24:392][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XDO4T1D9VVNJMCGEA7HPDIAEEB37344DD44A85193006B5826C706B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/M0/XDO4T1D9VVNJMCGEA7HPDI.uasset'
+[2026.12.09-16.50.24:395][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/M5/654C4N41JFV48QE49KT7P7
+[2026.12.09-16.50.24:396][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/654C4N41JFV48QE49KT7P7C148E5204AF335A98EFA719F6497CCE4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/M5/654C4N41JFV48QE49KT7P7.uasset'
+[2026.12.09-16.50.24:399][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/MJ/K9MQXST76ZRIHTOY7G7LA8
+[2026.12.09-16.50.24:400][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/K9MQXST76ZRIHTOY7G7LA86D67180C435FE1B9AA0035BD1FC8DAC6.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/MJ/K9MQXST76ZRIHTOY7G7LA8.uasset'
+[2026.12.09-16.50.24:403][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/VE/GJSN84858I4OXWJU1NRK4V
+[2026.12.09-16.50.24:403][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/GJSN84858I4OXWJU1NRK4VC7C20FC545D1302C4B1189B3F66567B7.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/VE/GJSN84858I4OXWJU1NRK4V.uasset'
+[2026.12.09-16.50.24:406][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/YE/KNGDLXCZMW0NLG9U4DLP8T
+[2026.12.09-16.50.24:407][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KNGDLXCZMW0NLG9U4DLP8TAF03B3EF483BE8660106809F013BFD51.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/YE/KNGDLXCZMW0NLG9U4DLP8T.uasset'
+[2026.12.09-16.50.24:410][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/10/HPHSWVTCJEF203H2KG7O6S
+[2026.12.09-16.50.24:411][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/HPHSWVTCJEF203H2KG7O6S6E133132484F1FBE8CE1C2B6F085164A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/10/HPHSWVTCJEF203H2KG7O6S.uasset'
+[2026.12.09-16.50.24:414][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/AC/WI6ROORTAG16QVNBSH9KBN
+[2026.12.09-16.50.24:415][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WI6ROORTAG16QVNBSH9KBNFB09ACD345926D806288A7BA64A3CA9C.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/AC/WI6ROORTAG16QVNBSH9KBN.uasset'
+[2026.12.09-16.50.24:418][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/AG/ZN9W7MB9MSK4H66C6CWMMP
+[2026.12.09-16.50.24:419][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/ZN9W7MB9MSK4H66C6CWMMPD27391A843FD3A18477D5294AEB64A5D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/AG/ZN9W7MB9MSK4H66C6CWMMP.uasset'
+[2026.12.09-16.50.24:422][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/DX/KT3JN2CI9UEKFK4CCVNAKZ
+[2026.12.09-16.50.24:423][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KT3JN2CI9UEKFK4CCVNAKZF65E66A542D4386033CF658BE9D0DC37.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/DX/KT3JN2CI9UEKFK4CCVNAKZ.uasset'
+[2026.12.09-16.50.24:428][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/G2/ROG0NZML53E749M6LE8IZY
+[2026.12.09-16.50.24:429][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/ROG0NZML53E749M6LE8IZYB158680A4BD485E25F2B5F839DEB206C.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/G2/ROG0NZML53E749M6LE8IZY.uasset'
+[2026.12.09-16.50.24:433][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/GF/4V7U2LPMAB5D5KTNLYYVZW
+[2026.12.09-16.50.24:434][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/4V7U2LPMAB5D5KTNLYYVZW0310992B4D0C9985B4FD408FE3A04F49.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/GF/4V7U2LPMAB5D5KTNLYYVZW.uasset'
+[2026.12.09-16.50.24:438][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/H3/UG321T06YWSQW8ZZHJMINW
+[2026.12.09-16.50.24:439][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/UG321T06YWSQW8ZZHJMINWE66A601C4F23D7C527319C98821B3C52.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/H3/UG321T06YWSQW8ZZHJMINW.uasset'
+[2026.12.09-16.50.24:442][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/J2/VV95JO7H9NUTV1M5HKC8WN
+[2026.12.09-16.50.24:443][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/VV95JO7H9NUTV1M5HKC8WN31B9DF484756AC9C6E7E6BB7D0A63411.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/J2/VV95JO7H9NUTV1M5HKC8WN.uasset'
+[2026.12.09-16.50.24:446][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/KU/WSZDNLAMF8AOJU9J9B3IRK
+[2026.12.09-16.50.24:447][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WSZDNLAMF8AOJU9J9B3IRKD32C30A749A709D916537B86EBF25D01.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/KU/WSZDNLAMF8AOJU9J9B3IRK.uasset'
+[2026.12.09-16.50.24:450][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/N6/0JMVQZXHRIYG3Z3ADQLSDP
+[2026.12.09-16.50.24:450][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/0JMVQZXHRIYG3Z3ADQLSDP596455BE4F2ABFE0CD3854833F5F0836.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/N6/0JMVQZXHRIYG3Z3ADQLSDP.uasset'
+[2026.12.09-16.50.24:453][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/X1/3QXBT33LRL5RUZXRHPG79L
+[2026.12.09-16.50.24:454][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/3QXBT33LRL5RUZXRHPG79L9113B2CE4036828AA32742B0C1C7700D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/X1/3QXBT33LRL5RUZXRHPG79L.uasset'
+[2026.12.09-16.50.24:458][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/XS/1MMOIJL3OLWUZ5A5COEAXC
+[2026.12.09-16.50.24:459][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/1MMOIJL3OLWUZ5A5COEAXC3B7541834A94C2C969066F8C769AD1FC.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/XS/1MMOIJL3OLWUZ5A5COEAXC.uasset'
+[2026.12.09-16.50.24:461][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/ZH/82TQZ05A43DGYX32WTEKEE
+[2026.12.09-16.50.24:461][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/82TQZ05A43DGYX32WTEKEE926E9E23497ECA50B19A9BA056C2A268.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/ZH/82TQZ05A43DGYX32WTEKEE.uasset'
+[2026.12.09-16.50.24:466][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/ZN/NT1H8A72TMMXTWR1ZQDSM3
+[2026.12.09-16.50.24:466][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/NT1H8A72TMMXTWR1ZQDSM37A915C53421B7C7C79C2F49D69963223.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/ZN/NT1H8A72TMMXTWR1ZQDSM3.uasset'
+[2026.12.09-16.50.24:470][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/2A/WHEPDXK7J0YKS8JDHD12VC
+[2026.12.09-16.50.24:471][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WHEPDXK7J0YKS8JDHD12VC965556A8491A1D92429810A4AECB5E63.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/2A/WHEPDXK7J0YKS8JDHD12VC.uasset'
+[2026.12.09-16.50.24:474][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/43/BE6WPHQS5LXBVGZPQUJINM
+[2026.12.09-16.50.24:475][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/BE6WPHQS5LXBVGZPQUJINMD9581161418EDCB7FC9A89BEAD99AB1C.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/43/BE6WPHQS5LXBVGZPQUJINM.uasset'
+[2026.12.09-16.50.24:478][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/55/69AD7JUEULOIS27Z6Z1U2C
+[2026.12.09-16.50.24:479][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/69AD7JUEULOIS27Z6Z1U2CBC104DF744C63E336751BBB0685A16BB.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/55/69AD7JUEULOIS27Z6Z1U2C.uasset'
+[2026.12.09-16.50.24:484][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/DK/MWJSU44FROWGTX8S6KAA9K
+[2026.12.09-16.50.24:484][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/MWJSU44FROWGTX8S6KAA9KAE20F41C47CCC7E2792267BF8FD6A7D8.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/DK/MWJSU44FROWGTX8S6KAA9K.uasset'
+[2026.12.09-16.50.24:489][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/E8/WV7607TLN4ISTTNWK8SJLS
+[2026.12.09-16.50.24:490][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WV7607TLN4ISTTNWK8SJLSA66AC2E04B3646101E0EC0AC50C2AAC3.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/E8/WV7607TLN4ISTTNWK8SJLS.uasset'
+[2026.12.09-16.50.24:495][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/GN/SYWNOXPQWHLOO7AKIMYJNJ
+[2026.12.09-16.50.24:496][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SYWNOXPQWHLOO7AKIMYJNJ595CEC164FBECEBCCFFE8ABCC912ECF4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/GN/SYWNOXPQWHLOO7AKIMYJNJ.uasset'
+[2026.12.09-16.50.24:499][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/GU/L0GY65DFOUT5D3WDFE8DLQ
+[2026.12.09-16.50.24:500][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/L0GY65DFOUT5D3WDFE8DLQ4FF86ABC48FF69B87D3E6CB8487D0389.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/GU/L0GY65DFOUT5D3WDFE8DLQ.uasset'
+[2026.12.09-16.50.24:505][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/H0/3WIBOVW1NTGNJEI3VFEVT6
+[2026.12.09-16.50.24:505][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/3WIBOVW1NTGNJEI3VFEVT6BC00F90246792338FD06E1AC16EB4949.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/H0/3WIBOVW1NTGNJEI3VFEVT6.uasset'
+[2026.12.09-16.50.24:509][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/JP/NLFI9D44722ZKSDG6T8KXH
+[2026.12.09-16.50.24:510][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/NLFI9D44722ZKSDG6T8KXH8EF119374C61A061C400359FD9E67935.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/JP/NLFI9D44722ZKSDG6T8KXH.uasset'
+[2026.12.09-16.50.24:514][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/OJ/P5W04O7HOB3G21RLVOAHUY
+[2026.12.09-16.50.24:515][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/P5W04O7HOB3G21RLVOAHUY77803C8A4B672FACAA2B9296BD4FD6A7.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/OJ/P5W04O7HOB3G21RLVOAHUY.uasset'
+[2026.12.09-16.50.24:521][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/PL/GJM50KB5DWSIXBGBA1PKQZ
+[2026.12.09-16.50.24:522][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/GJM50KB5DWSIXBGBA1PKQZA189A2E845B99D616BF8FC9074465376.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/PL/GJM50KB5DWSIXBGBA1PKQZ.uasset'
+[2026.12.09-16.50.24:527][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/ZV/3DMZPOUVZYZNQIWU7WP0CV
+[2026.12.09-16.50.24:528][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/3DMZPOUVZYZNQIWU7WP0CVF7ADF7B24D81F49A4E7B21AA5336B894.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/ZV/3DMZPOUVZYZNQIWU7WP0CV.uasset'
+[2026.12.09-16.50.24:532][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/0T/Y6L7TTLN477583ULSC225H
+[2026.12.09-16.50.24:533][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Y6L7TTLN477583ULSC225H2C120F824FA7AC8A9C78A9858FAF3CCE.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/0T/Y6L7TTLN477583ULSC225H.uasset'
+[2026.12.09-16.50.24:541][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/2G/QL8QXN4O3M6R148ZUFWVPY
+[2026.12.09-16.50.24:542][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/QL8QXN4O3M6R148ZUFWVPY85DC7B1D45E853EFB6786CBC47D8535B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/2G/QL8QXN4O3M6R148ZUFWVPY.uasset'
+[2026.12.09-16.50.24:545][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/3P/WQBHXCJL1HV2YW2XJ2ID0P
+[2026.12.09-16.50.24:546][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WQBHXCJL1HV2YW2XJ2ID0PABFB9AE145E5EABA0FF4338E11FEC180.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/3P/WQBHXCJL1HV2YW2XJ2ID0P.uasset'
+[2026.12.09-16.50.24:550][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/5Q/SEHOST4BGZY4KA2H58OGCI
+[2026.12.09-16.50.24:551][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SEHOST4BGZY4KA2H58OGCIE5C6A1C14E3F7BC597C1D99B5AE12DEB.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/5Q/SEHOST4BGZY4KA2H58OGCI.uasset'
+[2026.12.09-16.50.24:555][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/94/8UOSRJCC4UZXXD501LDOTV
+[2026.12.09-16.50.24:555][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/8UOSRJCC4UZXXD501LDOTVAD65E673480154EDA399E79F437CF029.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/94/8UOSRJCC4UZXXD501LDOTV.uasset'
+[2026.12.09-16.50.24:559][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/BC/0JKPBBSP8L4SW8BMFA9ZZI
+[2026.12.09-16.50.24:560][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/0JKPBBSP8L4SW8BMFA9ZZID8AA752D4C24B956FC428EA155692EC4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/BC/0JKPBBSP8L4SW8BMFA9ZZI.uasset'
+[2026.12.09-16.50.24:563][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/CC/FV9051C3G0OYECY960Q2IT
+[2026.12.09-16.50.24:564][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/FV9051C3G0OYECY960Q2IT6ECE6C30419BE80D3774179A2591C3AC.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/CC/FV9051C3G0OYECY960Q2IT.uasset'
+[2026.12.09-16.50.24:568][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/EQ/9SL0H770DC60IEXVA2HEEV
+[2026.12.09-16.50.24:568][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9SL0H770DC60IEXVA2HEEVB22530B945CB1F04FD5DDCA9D58E0B3A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/EQ/9SL0H770DC60IEXVA2HEEV.uasset'
+[2026.12.09-16.50.24:572][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/H8/7JYZUDW7RY0MT3W4SRLFPU
+[2026.12.09-16.50.24:573][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/7JYZUDW7RY0MT3W4SRLFPU716221604CA2938E666DC1B07D4BD9C3.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/H8/7JYZUDW7RY0MT3W4SRLFPU.uasset'
+[2026.12.09-16.50.24:590][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/IK/XL8YZ0UCUGNV79V00JXM2R
+[2026.12.09-16.50.24:591][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XL8YZ0UCUGNV79V00JXM2R46D719A04799AED1C7096F9C0A96D812.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/IK/XL8YZ0UCUGNV79V00JXM2R.uasset'
+[2026.12.09-16.50.24:595][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/KT/O9OIHWJTC139KVLFE0OGUD
+[2026.12.09-16.50.24:596][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/O9OIHWJTC139KVLFE0OGUD7135FCDA4FF7352BCC39EFA81D42E39B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/KT/O9OIHWJTC139KVLFE0OGUD.uasset'
+[2026.12.09-16.50.24:601][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/LA/XVYSJLJYB08ZXOXYSV3T6Q
+[2026.12.09-16.50.24:601][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XVYSJLJYB08ZXOXYSV3T6Q06F53EE94E6B9031264549971A12C983.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/LA/XVYSJLJYB08ZXOXYSV3T6Q.uasset'
+[2026.12.09-16.50.24:609][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/NG/WTF40P543HT6HWJ1WD0182
+[2026.12.09-16.50.24:610][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WTF40P543HT6HWJ1WD0182DF3312B24D205C1433A00C9C03088C8E.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/NG/WTF40P543HT6HWJ1WD0182.uasset'
+[2026.12.09-16.50.24:616][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/PQ/ZNDHOXUK1VN7O9BCZAR5VJ
+[2026.12.09-16.50.24:619][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/ZNDHOXUK1VN7O9BCZAR5VJF50C87ED4FE97F6B38614FAC1E72B7ED.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/PQ/ZNDHOXUK1VN7O9BCZAR5VJ.uasset'
+[2026.12.09-16.50.24:623][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/S8/9OWV12T6DYHKGLGBQU8FEX
+[2026.12.09-16.50.24:624][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9OWV12T6DYHKGLGBQU8FEX4FBA7D9849DEA65451973A9EC24E9F98.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/S8/9OWV12T6DYHKGLGBQU8FEX.uasset'
+[2026.12.09-16.50.24:632][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/ZW/F5LSWEJGUGQUNWCJ8AJE3C
+[2026.12.09-16.50.24:632][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/F5LSWEJGUGQUNWCJ8AJE3CE47083C4458A9E880B3DBB82BE8098FF.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/ZW/F5LSWEJGUGQUNWCJ8AJE3C.uasset'
+[2026.12.09-16.50.24:640][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/6T/EO0TWDL1NE76HHC7ULFYRE
+[2026.12.09-16.50.24:641][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/EO0TWDL1NE76HHC7ULFYRE1DF48D1C4112986B287077955B3F7F69.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/6T/EO0TWDL1NE76HHC7ULFYRE.uasset'
+[2026.12.09-16.50.24:646][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/89/XI5VW34VI60TWLGO6XKZCM
+[2026.12.09-16.50.24:647][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XI5VW34VI60TWLGO6XKZCMF1FF09C643EF8F7DD7366F9CBDC130A1.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/89/XI5VW34VI60TWLGO6XKZCM.uasset'
+[2026.12.09-16.50.24:652][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/BO/KMNF2J7OU138AMF4UD98VZ
+[2026.12.09-16.50.24:653][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KMNF2J7OU138AMF4UD98VZ23F2CD97434D3AD7D5D83B89218EA45E.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/BO/KMNF2J7OU138AMF4UD98VZ.uasset'
+[2026.12.09-16.50.24:658][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/P8/BJEJYNUHR93UZS3V34PDNZ
+[2026.12.09-16.50.24:658][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/BJEJYNUHR93UZS3V34PDNZFDE4089E4F4736CB0223BE899822C456.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/P8/BJEJYNUHR93UZS3V34PDNZ.uasset'
+[2026.12.09-16.50.24:661][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/QQ/8MKBHROBR45ZDK0LNN9EWC
+[2026.12.09-16.50.24:663][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/8MKBHROBR45ZDK0LNN9EWCAB8913AD4A5267678AC0C2AD59CEC75D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/QQ/8MKBHROBR45ZDK0LNN9EWC.uasset'
+[2026.12.09-16.50.24:667][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/RR/GOSFC9KOCR6X2J6PN11TKL
+[2026.12.09-16.50.24:669][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/GOSFC9KOCR6X2J6PN11TKL98CD96C5424E893AC11E49B89BCAA222.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/RR/GOSFC9KOCR6X2J6PN11TKL.uasset'
+[2026.12.09-16.50.24:675][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/ZQ/9OYE5HNNXRJY2U2DBJLST8
+[2026.12.09-16.50.24:675][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9OYE5HNNXRJY2U2DBJLST8EF274822460EB98C1DA9FD908ACA4680.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/ZQ/9OYE5HNNXRJY2U2DBJLST8.uasset'
+[2026.12.09-16.50.24:680][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/0U/CY06ZRH94U8A0LHN5KX2A6
+[2026.12.09-16.50.24:681][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/CY06ZRH94U8A0LHN5KX2A6BC1930F6434C5F24B735CD9FFDBF6E10.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/0U/CY06ZRH94U8A0LHN5KX2A6.uasset'
+[2026.12.09-16.50.24:685][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/27/KM6E9R6Q53MWLBLU0L2L24
+[2026.12.09-16.50.24:685][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KM6E9R6Q53MWLBLU0L2L24A2D16F5A40C6D2DA0E2D91B0BC98EDE2.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/27/KM6E9R6Q53MWLBLU0L2L24.uasset'
+[2026.12.09-16.50.24:689][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/7Y/YKDQY1W9VCZJ5A4PYOGNDV
+[2026.12.09-16.50.24:701][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/YKDQY1W9VCZJ5A4PYOGNDV0A9E66F74F41B2288CF944B21886A9D6.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/7Y/YKDQY1W9VCZJ5A4PYOGNDV.uasset'
+[2026.12.09-16.50.24:706][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/95/9L6KTNJG804I2D3OSK6LN9
+[2026.12.09-16.50.24:708][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9L6KTNJG804I2D3OSK6LN9513C8B7940419B0CD6633F8FC3A6386A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/95/9L6KTNJG804I2D3OSK6LN9.uasset'
+[2026.12.09-16.50.24:712][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/EP/VJALJM3XIFE3GAHTOVIK0L
+[2026.12.09-16.50.24:713][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/VJALJM3XIFE3GAHTOVIK0LC262A5864BADA12EADCF76B4ADF764F1.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/EP/VJALJM3XIFE3GAHTOVIK0L.uasset'
+[2026.12.09-16.50.24:718][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J2/F892VIUFKW85KYDF41SK3A
+[2026.12.09-16.50.24:719][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/F892VIUFKW85KYDF41SK3A94851539430A697494BF4296C9C78606.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J2/F892VIUFKW85KYDF41SK3A.uasset'
+[2026.12.09-16.50.24:725][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/KT/PH69S5W1YU63ZXHJHOLW6H
+[2026.12.09-16.50.24:725][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/PH69S5W1YU63ZXHJHOLW6H8A2852714DBD34B6FE05F08D59BD5BF9.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/KT/PH69S5W1YU63ZXHJHOLW6H.uasset'
+[2026.12.09-16.50.24:729][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/TJ/5GYZEHEL2Z5HMOLFH19P06
+[2026.12.09-16.50.24:730][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/5GYZEHEL2Z5HMOLFH19P06E0CCE4614B8D52A4039D41A5504C4A72.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/TJ/5GYZEHEL2Z5HMOLFH19P06.uasset'
+[2026.12.09-16.50.24:736][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/8H/GEXO7FZ76B6V65X8H69YEC
+[2026.12.09-16.50.24:737][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/GEXO7FZ76B6V65X8H69YEC43D0DE4D47396AC27706AB9D407389D0.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/8H/GEXO7FZ76B6V65X8H69YEC.uasset'
+[2026.12.09-16.50.24:743][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/C6/MMFQABLFQZMH2J2KI6Z8MY
+[2026.12.09-16.50.24:745][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/MMFQABLFQZMH2J2KI6Z8MY80FFF5B3434C823B61231D870C80F43C.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/C6/MMFQABLFQZMH2J2KI6Z8MY.uasset'
+[2026.12.09-16.50.24:752][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/J7/3MW7CAQXNGJNFEV9UAY7HN
+[2026.12.09-16.50.24:753][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/3MW7CAQXNGJNFEV9UAY7HN2346D72D403EAE586A6822AF493CBF35.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/J7/3MW7CAQXNGJNFEV9UAY7HN.uasset'
+[2026.12.09-16.50.24:757][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/UQ/YW70XUGS8J7VMFBWXWBPYC
+[2026.12.09-16.50.24:758][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/YW70XUGS8J7VMFBWXWBPYC7156F85C4D3E60FBCA5000B688879797.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/UQ/YW70XUGS8J7VMFBWXWBPYC.uasset'
+[2026.12.09-16.50.24:763][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/W8/W2LSZN43FWB4UOKW09W0Z3
+[2026.12.09-16.50.24:764][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/W2LSZN43FWB4UOKW09W0Z325FBD4B3442638C0EC936D90308DDD3B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/W8/W2LSZN43FWB4UOKW09W0Z3.uasset'
+[2026.12.09-16.50.24:770][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/ZA/LGW6IO1TNKOK5CKXSHO54H
+[2026.12.09-16.50.24:771][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/LGW6IO1TNKOK5CKXSHO54H3F47AD334E2954693A4CD4A227DFB08C.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/ZA/LGW6IO1TNKOK5CKXSHO54H.uasset'
+[2026.12.09-16.50.24:777][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/24/QYBMJSCYXSQOTDMXNDJ8GX
+[2026.12.09-16.50.24:789][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/QYBMJSCYXSQOTDMXNDJ8GXC72DB58148D067017790219CE1D6057F.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/24/QYBMJSCYXSQOTDMXNDJ8GX.uasset'
+[2026.12.09-16.50.24:795][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/LQ/6HV0PD40KGWO5Q8VGWXVPZ
+[2026.12.09-16.50.24:796][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/6HV0PD40KGWO5Q8VGWXVPZ4F37D97D4A85899031A655A56D86FC52.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/LQ/6HV0PD40KGWO5Q8VGWXVPZ.uasset'
+[2026.12.09-16.50.24:803][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/W9/KFUKBCFO9BHA1M38QRCDJL
+[2026.12.09-16.50.24:804][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KFUKBCFO9BHA1M38QRCDJL0B6692B7426B8885A3F1D3B509744D0B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/W9/KFUKBCFO9BHA1M38QRCDJL.uasset'
+[2026.12.09-16.50.24:808][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/1E/9PZ0JA6J5JT5F9MDVNGGEJ
+[2026.12.09-16.50.24:810][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9PZ0JA6J5JT5F9MDVNGGEJ329E80D14E8519D95FD01ABDB1056309.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/1E/9PZ0JA6J5JT5F9MDVNGGEJ.uasset'
+[2026.12.09-16.50.24:815][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/2S/PPW9KUQGI0QZ9HROG4G4RI
+[2026.12.09-16.50.24:816][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/PPW9KUQGI0QZ9HROG4G4RI84A5B7EF4CAF3AC084494AA6D8219204.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/2S/PPW9KUQGI0QZ9HROG4G4RI.uasset'
+[2026.12.09-16.50.24:822][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/2T/46EQ46F1MOQ4V1848QXZ2I
+[2026.12.09-16.50.24:823][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/46EQ46F1MOQ4V1848QXZ2IEC1D93804087C1E96224708815756141.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/2T/46EQ46F1MOQ4V1848QXZ2I.uasset'
+[2026.12.09-16.50.24:829][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/8B/7NFQAIKMBLSHBON3SSQ3G4
+[2026.12.09-16.50.24:830][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/7NFQAIKMBLSHBON3SSQ3G4EA8DA23D418F18971CBE0EA9AA0D147B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/8B/7NFQAIKMBLSHBON3SSQ3G4.uasset'
+[2026.12.09-16.50.24:835][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/HI/LJJ5ITO73OWPG4ADZDD8H3
+[2026.12.09-16.50.24:835][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/LJJ5ITO73OWPG4ADZDD8H3A2C38419440A4572D72332B14E70CA10.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/HI/LJJ5ITO73OWPG4ADZDD8H3.uasset'
+[2026.12.09-16.50.24:841][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/IK/CPCYRV3NYCV5SVZRGHJGHC
+[2026.12.09-16.50.24:843][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/CPCYRV3NYCV5SVZRGHJGHC7FC01E2542A1890EFECACB900F352F7D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/IK/CPCYRV3NYCV5SVZRGHJGHC.uasset'
+[2026.12.09-16.50.24:850][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/MU/6BJEEAZKYCMQ2LKH9W6X05
+[2026.12.09-16.50.24:851][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/6BJEEAZKYCMQ2LKH9W6X05B261E30D4447B29906B8A289AC8B6047.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/MU/6BJEEAZKYCMQ2LKH9W6X05.uasset'
+[2026.12.09-16.50.24:858][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/OY/6XK5OXEK4UW7T2HHI0HCIU
+[2026.12.09-16.50.24:860][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/6XK5OXEK4UW7T2HHI0HCIUE486F80144EFC94A52EE95AB1B297A34.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/OY/6XK5OXEK4UW7T2HHI0HCIU.uasset'
+[2026.12.09-16.50.24:864][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/WK/0VBHFQPC24WDXNFZU4URRR
+[2026.12.09-16.50.24:865][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/0VBHFQPC24WDXNFZU4URRRA54F2BD249E9ABA65DC767813A4F0E74.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/WK/0VBHFQPC24WDXNFZU4URRR.uasset'
+[2026.12.09-16.50.24:871][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/4Q/7D1A1VJLVQN5VJQ2Z3SHWJ
+[2026.12.09-16.50.24:872][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/7D1A1VJLVQN5VJQ2Z3SHWJ7A83FD9E4AA77F6AECDA1DA6AAF225E3.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/4Q/7D1A1VJLVQN5VJQ2Z3SHWJ.uasset'
+[2026.12.09-16.50.24:879][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/9V/QT96FGJTZ8G69ZGH0BMHM5
+[2026.12.09-16.50.24:880][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/QT96FGJTZ8G69ZGH0BMHM5620025AE42492D53372C1E8116096583.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/9V/QT96FGJTZ8G69ZGH0BMHM5.uasset'
+[2026.12.09-16.50.24:885][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/A4/Q8SQ7YKYVINQOQUO69IUWS
+[2026.12.09-16.50.24:886][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/Q8SQ7YKYVINQOQUO69IUWS2D1399F841383E345F8BFCAFE833DE57.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/A4/Q8SQ7YKYVINQOQUO69IUWS.uasset'
+[2026.12.09-16.50.24:890][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/CW/T8O9VYNHWJ84DOAUV4VB3W
+[2026.12.09-16.50.24:891][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/T8O9VYNHWJ84DOAUV4VB3WFBC05C784CE88C5FB26817947DC37B22.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/CW/T8O9VYNHWJ84DOAUV4VB3W.uasset'
+[2026.12.09-16.50.24:896][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/H4/PEV9BUUNJZ2TQ7PI28UET4
+[2026.12.09-16.50.24:897][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/PEV9BUUNJZ2TQ7PI28UET48BA546124A8E10AF559DB69973136A40.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/H4/PEV9BUUNJZ2TQ7PI28UET4.uasset'
+[2026.12.09-16.50.24:901][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/I4/YOUC0ZP69CVABNQ8T9PKM9
+[2026.12.09-16.50.24:903][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/YOUC0ZP69CVABNQ8T9PKM99DDBE4BF4C3FF3B08A1F828C3DB1269A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/I4/YOUC0ZP69CVABNQ8T9PKM9.uasset'
+[2026.12.09-16.50.24:908][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/UP/4PZRFM6HRSX31NRZD9V698
+[2026.12.09-16.50.24:909][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/4PZRFM6HRSX31NRZD9V698417FF8BC440A7CCDF1C34A8B29D3B912.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/UP/4PZRFM6HRSX31NRZD9V698.uasset'
+[2026.12.09-16.50.24:913][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/VV/6WK2JAK6CKRNC1TXU8D7UG
+[2026.12.09-16.50.24:914][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/6WK2JAK6CKRNC1TXU8D7UG6607B80A40B5EDFAA6BCD989048E89F3.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/VV/6WK2JAK6CKRNC1TXU8D7UG.uasset'
+[2026.12.09-16.50.24:917][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/VZ/A09W3YYJKTA6HN7ZSZA1BX
+[2026.12.09-16.50.24:918][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/A09W3YYJKTA6HN7ZSZA1BXA847211C40E1286A5A91CF83E8CE6F53.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/VZ/A09W3YYJKTA6HN7ZSZA1BX.uasset'
+[2026.12.09-16.50.24:921][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/XD/PI3TM7IBWXSIYRAERKY72Y
+[2026.12.09-16.50.24:922][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/PI3TM7IBWXSIYRAERKY72Y60BF638740DCF458A75E2FB5798E6C1F.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/XD/PI3TM7IBWXSIYRAERKY72Y.uasset'
+[2026.12.09-16.50.24:926][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/2J/6XP42MOG3UOM0I1WJ9X2OK
+[2026.12.09-16.50.24:926][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/6XP42MOG3UOM0I1WJ9X2OK22B0267D44D0FC4C225B1E87E231682E.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/2J/6XP42MOG3UOM0I1WJ9X2OK.uasset'
+[2026.12.09-16.50.24:930][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/61/XULEFEYWZAGXG0TUUUW089
+[2026.12.09-16.50.24:931][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XULEFEYWZAGXG0TUUUW0894716AC604737FF1D904D009FF1154DBD.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/61/XULEFEYWZAGXG0TUUUW089.uasset'
+[2026.12.09-16.50.24:934][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/AF/S1CIY61BTOKXW78GP0DTNI
+[2026.12.09-16.50.24:935][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/S1CIY61BTOKXW78GP0DTNI28F3D1EF485BF31EC3E98D8641FD16C3.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/AF/S1CIY61BTOKXW78GP0DTNI.uasset'
+[2026.12.09-16.50.24:938][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/BX/DMYSYOD0OLH1LI0PIBGOEC
+[2026.12.09-16.50.24:939][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/DMYSYOD0OLH1LI0PIBGOECADEDD6A1464DB60C5E6085859FE16095.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/BX/DMYSYOD0OLH1LI0PIBGOEC.uasset'
+[2026.12.09-16.50.24:943][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/D7/5QOU9E1FZMVHD22NZBC5BJ
+[2026.12.09-16.50.24:944][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/5QOU9E1FZMVHD22NZBC5BJC08760FA403A49E918862DB20E7972AB.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/D7/5QOU9E1FZMVHD22NZBC5BJ.uasset'
+[2026.12.09-16.50.24:947][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/I2/KSM7ZH06K3L85Z6P2352EC
+[2026.12.09-16.50.24:948][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KSM7ZH06K3L85Z6P2352EC20C0AB9541E1EC0DE3FD7281A84BD690.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/I2/KSM7ZH06K3L85Z6P2352EC.uasset'
+[2026.12.09-16.50.24:952][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/ID/J17RAP1FVELU91AH5BXSXR
+[2026.12.09-16.50.24:952][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/J17RAP1FVELU91AH5BXSXR18CF084C4FDE9BE0C3803FB2409E8F8C.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/ID/J17RAP1FVELU91AH5BXSXR.uasset'
+[2026.12.09-16.50.24:955][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/ML/YT9KWCBGCVC2GEB24J597K
+[2026.12.09-16.50.24:956][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/YT9KWCBGCVC2GEB24J597K31AB6FC14F0ACC2DDF43618E96933999.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/ML/YT9KWCBGCVC2GEB24J597K.uasset'
+[2026.12.09-16.50.24:959][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/Y7/9RPT24OUMLUTU5FBNF6IAF
+[2026.12.09-16.50.24:960][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/9RPT24OUMLUTU5FBNF6IAF4685E6E94E0DCF29F04AAF91ED7DD768.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/Y7/9RPT24OUMLUTU5FBNF6IAF.uasset'
+[2026.12.09-16.50.24:963][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/3Q/ALGY135ZVCZFUHOYMSTCLC
+[2026.12.09-16.50.24:963][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/ALGY135ZVCZFUHOYMSTCLC7196CF1141709CB96CB659B1B706EB0D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/3Q/ALGY135ZVCZFUHOYMSTCLC.uasset'
+[2026.12.09-16.50.24:967][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/3T/LFEN3KYL2USKSQEPKNH398
+[2026.12.09-16.50.24:967][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/LFEN3KYL2USKSQEPKNH398DA4FDC4B4E5CC126A424BB9E7D71DF02.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/3T/LFEN3KYL2USKSQEPKNH398.uasset'
+[2026.12.09-16.50.24:971][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/7F/E2A1EFMQB5Y8327MM22A65
+[2026.12.09-16.50.24:972][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/E2A1EFMQB5Y8327MM22A65734C5002478336753BE8AEBC7D94515D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/7F/E2A1EFMQB5Y8327MM22A65.uasset'
+[2026.12.09-16.50.24:976][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/BD/8XHTKRYLLKYMN69JL4B1VG
+[2026.12.09-16.50.24:977][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/8XHTKRYLLKYMN69JL4B1VG2078F2A94201E5810B00159E712C68F0.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/BD/8XHTKRYLLKYMN69JL4B1VG.uasset'
+[2026.12.09-16.50.24:981][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/ED/P1EYPYEGX1RENIXQDKJU61
+[2026.12.09-16.50.24:983][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/P1EYPYEGX1RENIXQDKJU6133347FCA4D86FBE63DD613BD8834F801.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/ED/P1EYPYEGX1RENIXQDKJU61.uasset'
+[2026.12.09-16.50.24:987][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/FP/6390KBWSBDTWKE94QYQ2BD
+[2026.12.09-16.50.24:988][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/6390KBWSBDTWKE94QYQ2BDA84AFF7A4AB765E7FAB0C8BFAB1FB693.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/FP/6390KBWSBDTWKE94QYQ2BD.uasset'
+[2026.12.09-16.50.24:995][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/IQ/4EFW2HDO9KT1K6GD1SZIS8
+[2026.12.09-16.50.24:997][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/4EFW2HDO9KT1K6GD1SZIS81F09B4A047AAE610F97E16BCB1786CB6.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/IQ/4EFW2HDO9KT1K6GD1SZIS8.uasset'
+[2026.12.09-16.50.25:002][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/LA/SFZJIE3ZAOSTG6BBSD2ZDB
+[2026.12.09-16.50.25:004][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SFZJIE3ZAOSTG6BBSD2ZDB8C5AE5B94F5074425F6B20956DF24568.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/LA/SFZJIE3ZAOSTG6BBSD2ZDB.uasset'
+[2026.12.09-16.50.25:011][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/Q8/ERVWCXV5ZA8JMF0ZO9VD7R
+[2026.12.09-16.50.25:013][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/ERVWCXV5ZA8JMF0ZO9VD7R101DE60B4B90476ECF93A99D55D0692E.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/Q8/ERVWCXV5ZA8JMF0ZO9VD7R.uasset'
+[2026.12.09-16.50.25:019][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/5C/7E3I7PHW9Y1Y46H6EIA3RY
+[2026.12.09-16.50.25:020][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/7E3I7PHW9Y1Y46H6EIA3RY25180071459925DAE7518FB6E02444FD.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/5C/7E3I7PHW9Y1Y46H6EIA3RY.uasset'
+[2026.12.09-16.50.25:029][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/8B/WLQFVD3V6X2DZQ3Q137F00
+[2026.12.09-16.50.25:040][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/WLQFVD3V6X2DZQ3Q137F00D813069B4933342DA8A533B9DC2FB68E.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/8B/WLQFVD3V6X2DZQ3Q137F00.uasset'
+[2026.12.09-16.50.25:047][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/8I/PXWJGVDCM0RQP0354I2YU7
+[2026.12.09-16.50.25:048][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/PXWJGVDCM0RQP0354I2YU7C187B9D3407C016266D036BEE13E1AA4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/8I/PXWJGVDCM0RQP0354I2YU7.uasset'
+[2026.12.09-16.50.25:055][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/DJ/HT1BIQBEVC3ZH29TO98ZAM
+[2026.12.09-16.50.25:056][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/HT1BIQBEVC3ZH29TO98ZAMC62ABE8243A183974AD961A1FFF40280.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/DJ/HT1BIQBEVC3ZH29TO98ZAM.uasset'
+[2026.12.09-16.50.25:063][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/HC/02ZTOK5EB6A6CDZYJTYGI8
+[2026.12.09-16.50.25:064][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/02ZTOK5EB6A6CDZYJTYGI866D6125C47A4E1971D4C98946CF01ADF.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/HC/02ZTOK5EB6A6CDZYJTYGI8.uasset'
+[2026.12.09-16.50.25:072][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/M3/G6YFWC54MSKBPPR5ES8BDS
+[2026.12.09-16.50.25:073][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/G6YFWC54MSKBPPR5ES8BDS12FDF9C74D26A786E123ACBA129EEC82.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/M3/G6YFWC54MSKBPPR5ES8BDS.uasset'
+[2026.12.09-16.50.25:079][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/MR/UDJJM810Y2OOFPWG0KNFI1
+[2026.12.09-16.50.25:080][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/UDJJM810Y2OOFPWG0KNFI1675696274AE37979628FC8A9A32D95D8.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/MR/UDJJM810Y2OOFPWG0KNFI1.uasset'
+[2026.12.09-16.50.25:086][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/PE/8D6ISR3889XPK2KRPHT34F
+[2026.12.09-16.50.25:086][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/8D6ISR3889XPK2KRPHT34F0A180C6047B66189769EC59532CD00D0.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/PE/8D6ISR3889XPK2KRPHT34F.uasset'
+[2026.12.09-16.50.25:092][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/U3/J4HRS7O6LJTIB9HDZVNJ8L
+[2026.12.09-16.50.25:093][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/J4HRS7O6LJTIB9HDZVNJ8L1EE3E48B4077C773154C58BCEA5F8041.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/U3/J4HRS7O6LJTIB9HDZVNJ8L.uasset'
+[2026.12.09-16.50.25:099][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/2A/H3WDTGBR7A9826KB030KNA
+[2026.12.09-16.50.25:100][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/H3WDTGBR7A9826KB030KNA4C303F6C4013E6BF7ECAECA3DF3E9BB4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/2A/H3WDTGBR7A9826KB030KNA.uasset'
+[2026.12.09-16.50.25:106][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/4D/T079D5VOIY9QAD3FEXXGKQ
+[2026.12.09-16.50.25:107][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/T079D5VOIY9QAD3FEXXGKQ69FBD8134CB6ECE116D0E98BB4108F0A.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/4D/T079D5VOIY9QAD3FEXXGKQ.uasset'
+[2026.12.09-16.50.25:114][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/DN/MLYG0Y8PXEEPHJ51W5066N
+[2026.12.09-16.50.25:115][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/MLYG0Y8PXEEPHJ51W5066N8F154E78423718F30A70BFACBA9C58DF.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/DN/MLYG0Y8PXEEPHJ51W5066N.uasset'
+[2026.12.09-16.50.25:122][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/GR/IY9PL6PCIL2GUY90DX06R8
+[2026.12.09-16.50.25:123][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/IY9PL6PCIL2GUY90DX06R87945DB0940FFA34D1D31929A538A70DA.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/GR/IY9PL6PCIL2GUY90DX06R8.uasset'
+[2026.12.09-16.50.25:131][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/GY/LCB5VXBSMS62WVHMUJVJ50
+[2026.12.09-16.50.25:132][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/LCB5VXBSMS62WVHMUJVJ507B19926A41592696A5B95E8E61038C9D.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/GY/LCB5VXBSMS62WVHMUJVJ50.uasset'
+[2026.12.09-16.50.25:141][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/HY/AO3VR9YCPOK0SE8TGRJGGJ
+[2026.12.09-16.50.25:142][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/AO3VR9YCPOK0SE8TGRJGGJ54444DAB45671EBC2CFF44A1B2E5A54B.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/HY/AO3VR9YCPOK0SE8TGRJGGJ.uasset'
+[2026.12.09-16.50.25:150][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/ID/7JUPN3GMOR2URW4LP5Q12U
+[2026.12.09-16.50.25:151][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/7JUPN3GMOR2URW4LP5Q12U4156FCD04865440A19AE2F8E3861CC48.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/ID/7JUPN3GMOR2URW4LP5Q12U.uasset'
+[2026.12.09-16.50.25:157][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/J7/XYTNK4NTWS4CLGW9YWVUBS
+[2026.12.09-16.50.25:158][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XYTNK4NTWS4CLGW9YWVUBSD67CB4E04CCAA7AE5070B6951B45DFAB.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/J7/XYTNK4NTWS4CLGW9YWVUBS.uasset'
+[2026.12.09-16.50.25:164][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/PR/H9DHLF76SX7GPSS6LZ5YGI
+[2026.12.09-16.50.25:165][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/H9DHLF76SX7GPSS6LZ5YGI72D8E94346A9EBAD697FA981385774AD.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/PR/H9DHLF76SX7GPSS6LZ5YGI.uasset'
+[2026.12.09-16.50.25:171][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/R1/DYH01PXHQYM1H7QFY8JJKZ
+[2026.12.09-16.50.25:173][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/DYH01PXHQYM1H7QFY8JJKZ8F0C09634EDEB3C33EC35493D8E661F6.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/R1/DYH01PXHQYM1H7QFY8JJKZ.uasset'
+[2026.12.09-16.50.25:181][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/RI/55C2MA6GI03ZKREAQ52187
+[2026.12.09-16.50.25:183][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/55C2MA6GI03ZKREAQ52187EC9674444369BADC9A5F63BE1626A5C7.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/RI/55C2MA6GI03ZKREAQ52187.uasset'
+[2026.12.09-16.50.25:189][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/W0/KSHYLKR1MG3GZ76OVDFVU1
+[2026.12.09-16.50.25:190][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/KSHYLKR1MG3GZ76OVDFVU160C842F9440504195C501F85442F8D4F.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/W0/KSHYLKR1MG3GZ76OVDFVU1.uasset'
+[2026.12.09-16.50.25:195][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/2P/1BBJOXD74XNVXQTVTRY1TR
+[2026.12.09-16.50.25:197][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/1BBJOXD74XNVXQTVTRY1TRED51F67144892484539910909BDC97B3.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/2P/1BBJOXD74XNVXQTVTRY1TR.uasset'
+[2026.12.09-16.50.25:203][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/OB/K6KO3Y7A0R6QSS624ZMQDU
+[2026.12.09-16.50.25:205][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/K6KO3Y7A0R6QSS624ZMQDUCE9AD2CB48449A5B2B8C0A9851963D8E.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/OB/K6KO3Y7A0R6QSS624ZMQDU.uasset'
+[2026.12.09-16.50.25:211][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/MZ/M2K77JFOJEBZ8BRERV8CZJ
+[2026.12.09-16.50.25:211][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/M2K77JFOJEBZ8BRERV8CZJA2DD9E0A44634E997DE19E8262A420C2.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/MZ/M2K77JFOJEBZ8BRERV8CZJ.uasset'
+[2026.12.09-16.50.25:216][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/BX/0AU1NCDX3OWXIBIFC07WOR
+[2026.12.09-16.50.25:216][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/0AU1NCDX3OWXIBIFC07WOR93722C8C48219D9E3C6B1F8A7EBCED31.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/BX/0AU1NCDX3OWXIBIFC07WOR.uasset'
+[2026.12.09-16.50.25:222][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/P2/XORKIZGO5LDXWURTH4RN1A
+[2026.12.09-16.50.25:223][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/XORKIZGO5LDXWURTH4RN1A62478164482967844BD5909658F767F9.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/P2/XORKIZGO5LDXWURTH4RN1A.uasset'
+[2026.12.09-16.50.25:230][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/7P/J5OTMJRSL5MXOOF8PEOLW8
+[2026.12.09-16.50.25:231][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/J5OTMJRSL5MXOOF8PEOLW8D1576BC8401F23EA2119C9B622F64F53.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/7P/J5OTMJRSL5MXOOF8PEOLW8.uasset'
+[2026.12.09-16.50.25:238][332]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/KQ/OJ2GIR2PYK1K1VWXGEQUQD
+[2026.12.09-16.50.25:240][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/OJ2GIR2PYK1K1VWXGEQUQD9689A4AD4C12BE23D674D1B06D1540D7.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/KQ/OJ2GIR2PYK1K1VWXGEQUQD.uasset'
+[2026.12.09-16.50.25:245][332]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPerson/Lvl_FirstPerson/6/BR/4I641X3QSQBGARCLJZTG2T
+[2026.12.09-16.50.25:245][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/4I641X3QSQBGARCLJZTG2TB71AE70C4A45F4BAA694968A1550FB17.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalObjects__/FirstPerson/Lvl_FirstPerson/6/BR/4I641X3QSQBGARCLJZTG2T.uasset'
+[2026.12.09-16.50.25:249][332]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPerson/Lvl_FirstPerson/5/HG/3HYQFOL70MCM1ZQ4QDFIVR
+[2026.12.09-16.50.25:249][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/3HYQFOL70MCM1ZQ4QDFIVR726C222F4A55616BC78B17ADAD6D6BE4.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalObjects__/FirstPerson/Lvl_FirstPerson/5/HG/3HYQFOL70MCM1ZQ4QDFIVR.uasset'
+[2026.12.09-16.50.25:253][332]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/FirstPerson/Lvl_FirstPerson/C/MC/CCJO6JPM2DUEYKEE855P94
+[2026.12.09-16.50.25:253][332]LogSavePackage: Moving '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/CCJO6JPM2DUEYKEE855P9435E9D5594D64D08FD7D820ABF372C5E8.tmp' to '../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Content/__ExternalObjects__/FirstPerson/Lvl_FirstPerson/C/MC/CCJO6JPM2DUEYKEE855P94.uasset'
+[2026.12.09-16.50.25:268][332]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.12 sec (total: 1.67 sec)
+[2026.12.09-16.50.25:468][332]LogContentValidation: Display: Starting to validate 152 assets
+[2026.12.09-16.50.25:468][332]LogContentValidation: Enabled validators:
+[2026.12.09-16.50.25:468][332]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-16.50.25:468][332]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-16.50.25:468][332]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-16.50.25:468][332]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-16.50.25:468][332]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-16.50.25:468][332]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-16.50.25:469][332]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.09-16.50.25:494][332]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/LOQ/OneDrive/Desktop/unreal files/geafp/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.09-16.50.29:607][567]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-16.50.29:708][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.31ms
+[2026.12.09-16.50.29:731][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.12.09-16.50.29:751][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.32ms
+[2026.12.09-16.50.29:764][567]LogFileHelpers: InternalPromptForCheckoutAndSave took 156.648 ms (total: 1.83 sec)
