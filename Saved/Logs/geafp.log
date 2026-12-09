@@ -3022,3 +3022,4 @@ Sampler Limit: 32
 [2026.12.09-16.50.29:731][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
 [2026.12.09-16.50.29:751][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.32ms
 [2026.12.09-16.50.29:764][567]LogFileHelpers: InternalPromptForCheckoutAndSave took 156.648 ms (total: 1.83 sec)
+[2026.12.09-16.52.59:529][120]LogDerivedDataCache: C:/Users/LOQ/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.001 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
