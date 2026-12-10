@@ -3222,3 +3222,235 @@ Sampler Limit: 32
 [2026.12.10-17.41.52:035][393]LogPlayLevel: Display: Destroying online subsystem :Context_11
 [2026.12.10-17.42.00:076][748]LogMaterial: Display: Material /Game/WallTextures/m_wall4.m_wall4 needed to have new flag set bUsedWithNanite !
 [2026.12.10-17.42.00:270][750]LogRenderer: Using fallback RTPSO
+[2026.12.10-17.43.23:806][361]LogUObjectHash: Compacting FUObjectHashTables data took   2.10ms
+[2026.12.10-17.43.23:839][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/FirstPerson/Lvl_FirstPerson_Auto3
+[2026.12.10-17.43.23:839][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Lvl_FirstPerson_Auto3C42E4D0146EB8320819CB9B6E64FEE0B.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/FirstPerson/Lvl_FirstPerson_Auto3.umap'
+[2026.12.10-17.43.23:855][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/XS/1MMOIJL3OLWUZ5A5COEAXC_Auto3
+[2026.12.10-17.43.23:856][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/1MMOIJL3OLWUZ5A5COEAXC_Auto3AF9B49F14CB85FA850E733A7E7D9305D.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/XS/1MMOIJL3OLWUZ5A5COEAXC_Auto3.uasset'
+[2026.12.10-17.43.23:871][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/7Y/YKDQY1W9VCZJ5A4PYOGNDV_Auto3
+[2026.12.10-17.43.23:872][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/YKDQY1W9VCZJ5A4PYOGNDV_Auto3FA03FDFB48AF786488F0FDBCF025D69F.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/7Y/YKDQY1W9VCZJ5A4PYOGNDV_Auto3.uasset'
+[2026.12.10-17.43.23:887][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/H4/PEV9BUUNJZ2TQ7PI28UET4_Auto3
+[2026.12.10-17.43.23:888][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/PEV9BUUNJZ2TQ7PI28UET4_Auto3B14A926947A32C31D663F89B2B830FB2.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/H4/PEV9BUUNJZ2TQ7PI28UET4_Auto3.uasset'
+[2026.12.10-17.43.23:903][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/XD/PI3TM7IBWXSIYRAERKY72Y_Auto3
+[2026.12.10-17.43.23:903][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/PI3TM7IBWXSIYRAERKY72Y_Auto3016EAC2B4E3E3B0C7065F1993093AF30.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/XD/PI3TM7IBWXSIYRAERKY72Y_Auto3.uasset'
+[2026.12.10-17.43.23:918][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/DC/QT8SP58IIJEW1IYVD3MT30_Auto3
+[2026.12.10-17.43.23:918][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/QT8SP58IIJEW1IYVD3MT30_Auto3437ADEDD483F2FC150AA9FB55A3960BD.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/DC/QT8SP58IIJEW1IYVD3MT30_Auto3.uasset'
+[2026.12.10-17.43.23:920][361]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.154
+[2026.12.10-17.43.23:920][361]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.154
+[2026.12.10-17.43.23:920][361]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/WallTextures/m_wall4] ([1] browsable assets)...
+[2026.12.10-17.43.23:920][361]OBJ SavePackage: Finished generating thumbnails for package [/Game/WallTextures/m_wall4]
+[2026.12.10-17.43.23:935][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/WallTextures/m_wall4_Auto3
+[2026.12.10-17.43.23:935][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/m_wall4_Auto3A576F778490ED3CD667838AD27671675.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/WallTextures/m_wall4_Auto3.uasset'
+[2026.12.10-17.43.23:938][361]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/audio/audio2] ([1] browsable assets)...
+[2026.12.10-17.43.23:985][361]OBJ SavePackage:     Rendered thumbnail for [SoundWave /Game/audio/audio2.audio2]
+[2026.12.10-17.43.23:985][361]OBJ SavePackage: Finished generating thumbnails for package [/Game/audio/audio2]
+[2026.12.10-17.43.23:986][361]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/audio/audio2" FILE="../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/audio/audio2_Auto3.uasset" SILENT=false AUTOSAVING=true
+[2026.12.10-17.43.24:092][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/audio/audio2_Auto3
+[2026.12.10-17.43.24:092][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/audio2_Auto3A754F74C476A5D42C0F8FCA23B597F66.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/audio/audio2_Auto3.uasset'
+[2026.12.10-17.43.24:096][361]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/audio/bg_music] ([1] browsable assets)...
+[2026.12.10-17.43.24:096][361]OBJ SavePackage: Finished generating thumbnails for package [/Game/audio/bg_music]
+[2026.12.10-17.43.24:096][361]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/audio/bg_music" FILE="../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/audio/bg_music_Auto3.uasset" SILENT=false AUTOSAVING=true
+[2026.12.10-17.43.24:112][361]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/audio/bg_music_Auto3
+[2026.12.10-17.43.24:112][361]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/bg_music_Auto318EB24E34944FF7046D867883DC95483.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Autosaves/Game/audio/bg_music_Auto3.uasset'
+[2026.12.10-17.43.24:113][361]LogFileHelpers: Auto-saving content packages took 0.193
+[2026.12.10-17.46.58:397][587]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2594.749512
+[2026.12.10-17.46.58:994][614]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-17.46.58:994][614]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2595.323730, Update Interval: 337.010406
+[2026.12.10-17.48.36:436][ 26]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-17.48.36:447][ 26]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.10-17.48.36:447][ 26]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.10-17.48.36:451][ 26]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 3.633 ms (total: 19.166 ms)
+[2026.12.10-17.48.36:451][ 26]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-17.48.36:451][ 26]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.10-17.48.36:476][ 26]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.10-17.48.36:481][ 26]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 5.156 ms (total: 27.274 ms)
+[2026.12.10-17.48.36:482][ 26]LogPlayLevel: PIE: StaticDuplicateObject took: (0.030442s)
+[2026.12.10-17.48.36:482][ 26]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.030505s)
+[2026.12.10-17.48.36:521][ 26]LogUObjectHash: Compacting FUObjectHashTables data took   2.36ms
+[2026.12.10-17.48.36:526][ 26]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.10-17.48.36:529][ 26]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.10-17.48.36:529][ 26]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.10-17.48.36:529][ 26]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.10-17.48.36:529][ 26]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.10-17.48.36:534][ 26]LogWorldPartition: Display: WorldPartition initialize took 6.424 ms (total: 2.05 sec)
+[2026.12.10-17.48.36:535][ 26]LogPlayLevel: PIE: World Init took: (0.009291s)
+[2026.12.10-17.48.36:536][ 26]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.12.10-17.48.36:536][ 26]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-17.48.36:537][ 26]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-17.48.36:537][ 26]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-17.48.36:537][ 26]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-17.48.36:537][ 26]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-17.48.36:537][ 26]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-17.48.36:537][ 26]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-17.48.36:537][ 26]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-17.48.36:537][ 26]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-17.48.36:537][ 26]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-17.48.36:537][ 26]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-17.48.36:540][ 26]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.10-17.48.36:803][ 26]LogAudioMixer: Display: Using Audio Hardware Device Speaker (Realtek(R) Audio)
+[2026.12.10-17.48.36:803][ 26]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-17.48.36:804][ 26]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-17.48.36:804][ 26]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-17.48.36:805][ 26]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.12.10-17.48.36:805][ 26]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.12.10-17.48.36:809][ 26]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.12.10-17.48.36:809][ 26]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.12.10-17.48.36:809][ 26]LogInit: FAudioDevice initialized with ID 6.
+[2026.12.10-17.48.36:809][ 26]LogAudio: Display: Audio Device (ID: 6) registered with world 'Lvl_FirstPerson'.
+[2026.12.10-17.48.36:809][ 26]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.10-17.48.36:815][ 26]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.10-17.48.36:822][ 26]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.12.10-22.48.36
+[2026.12.10-17.48.36:823][ 26]LogWorld: Bringing up level for play took: 0.007777
+[2026.12.10-17.48.36:828][ 26]LogOnline: OSS: Created online subsystem instance for: :Context_12
+[2026.12.10-17.48.36:839][ 26]PIE: Server logged in
+[2026.12.10-17.48.36:843][ 26]PIE: Play in editor total start time 0.396 seconds.
+[2026.12.10-17.48.36:904][ 27]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.10-17.49.30:765][640]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-17.49.30:765][640]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.10-17.49.30:765][640]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-17.49.30:767][640]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-17.49.30:767][640]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.10-17.49.30:770][640]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-17.49.30:777][640]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-17.49.30:813][640]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-17.49.30:814][640]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.10-17.49.30:814][640]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=4
+[2026.12.10-17.49.30:817][640]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=2
+[2026.12.10-17.49.30:833][640]LogUObjectHash: Compacting FUObjectHashTables data took   2.03ms
+[2026.12.10-17.49.30:949][641]LogPlayLevel: Display: Destroying online subsystem :Context_12
+[2026.12.10-17.49.32:013][692]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-17.49.32:024][692]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.10-17.49.32:024][692]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.10-17.49.32:028][692]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 3.378 ms (total: 22.545 ms)
+[2026.12.10-17.49.32:028][692]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-17.49.32:028][692]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.10-17.49.32:054][692]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.10-17.49.32:059][692]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 4.772 ms (total: 32.047 ms)
+[2026.12.10-17.49.32:059][692]LogPlayLevel: PIE: StaticDuplicateObject took: (0.030710s)
+[2026.12.10-17.49.32:059][692]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.030771s)
+[2026.12.10-17.49.32:097][692]LogUObjectHash: Compacting FUObjectHashTables data took   1.86ms
+[2026.12.10-17.49.32:098][692]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.10-17.49.32:101][692]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.10-17.49.32:101][692]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.10-17.49.32:101][692]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.10-17.49.32:101][692]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.10-17.49.32:107][692]LogWorldPartition: Display: WorldPartition initialize took 5.627 ms (total: 2.06 sec)
+[2026.12.10-17.49.32:107][692]LogPlayLevel: PIE: World Init took: (0.008381s)
+[2026.12.10-17.49.32:109][692]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-17.49.32:109][692]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-17.49.32:109][692]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-17.49.32:109][692]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-17.49.32:109][692]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-17.49.32:109][692]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-17.49.32:112][692]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.10-17.49.32:365][692]LogAudioMixer: Display: Using Audio Hardware Device Speaker (Realtek(R) Audio)
+[2026.12.10-17.49.32:365][692]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-17.49.32:365][692]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-17.49.32:365][692]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-17.49.32:366][692]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2026.12.10-17.49.32:366][692]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.12.10-17.49.32:370][692]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.12.10-17.49.32:370][692]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2026.12.10-17.49.32:370][692]LogInit: FAudioDevice initialized with ID 7.
+[2026.12.10-17.49.32:370][692]LogAudio: Display: Audio Device (ID: 7) registered with world 'Lvl_FirstPerson'.
+[2026.12.10-17.49.32:370][692]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.10-17.49.32:375][692]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.10-17.49.32:384][692]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.12.10-22.49.32
+[2026.12.10-17.49.32:385][692]LogWorld: Bringing up level for play took: 0.008019
+[2026.12.10-17.49.32:389][692]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2026.12.10-17.49.32:399][692]PIE: Server logged in
+[2026.12.10-17.49.32:402][692]PIE: Play in editor total start time 0.377 seconds.
+[2026.12.10-17.49.32:457][693]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.10-17.52.52:642][384]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-17.52.52:642][384]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.10-17.52.52:642][384]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-17.52.52:646][384]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-17.52.52:646][384]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.10-17.52.52:647][384]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-17.52.52:656][384]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-17.52.52:690][384]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-17.52.52:692][384]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.10-17.52.52:692][384]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=4
+[2026.12.10-17.52.52:696][384]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=2
+[2026.12.10-17.52.52:708][384]LogUObjectHash: Compacting FUObjectHashTables data took   2.50ms
+[2026.12.10-17.52.52:830][385]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2026.12.10-17.53.25:461][521]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2981.826172
+[2026.12.10-17.53.26:795][525]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-17.53.26:795][525]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2982.826172, Update Interval: 337.964417
+[2026.12.10-17.55.43:172][ 32]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/WallTextures/m_wall2.m_wall2
+[2026.12.10-17.55.43:178][ 32]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_7
+[2026.12.10-17.55.44:274][ 32]MaterialEditorStats: Texture samplers: 0/16
+[2026.12.10-17.55.44:274][ 32]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.10-17.55.44:274][ 32]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.10-17.55.44:274][ 32]MaterialEditorStats: Shader Count: 0
+[2026.12.10-17.55.44:274][ 32]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: Base pass shader: 178 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 2
+Sampler Limit: 32
+
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: Resources Used: 5
+Resource Limit: 64
+Samplers Used: 0
+Sampler Limit: 32
+
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: Texture samplers: 2/16
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(1)
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: Shader Count: 5
+[2026.12.10-17.55.44:412][ 34]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.12.10-17.55.44:441][ 35]LogRenderer: Using fallback RTPSO
+[2026.12.10-17.56.10:432][ 91]LogSlate: Window 'm_wall2' being destroyed
+[2026.12.10-17.56.10:463][ 91]LogSlate: Window 'm_wall2' being destroyed
+[2026.12.10-17.56.10:503][ 91]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-17.56.10:503][ 91]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-17.56.10:602][ 91]LogUObjectHash: Compacting FUObjectHashTables data took   2.42ms
+[2026.12.10-17.56.10:650][ 94]LogRenderer: Using fallback RTPSO
+[2026.12.10-17.59.42:039][385]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3358.414307
+[2026.12.10-17.59.43:373][389]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-17.59.43:373][389]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3359.413574, Update Interval: 320.609161
+[2026.12.10-18.05.09:480][296]LogDerivedDataCache: C:/Users/cyeda/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.10-18.05.34:876][533]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3711.251953
+[2026.12.10-18.05.35:353][555]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-18.05.35:353][555]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3711.707520, Update Interval: 305.995056
+[2026.12.10-18.11.27:733][304]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4064.113037
+[2026.12.10-18.11.29:067][308]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-18.11.29:068][308]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4065.112549, Update Interval: 306.236755
+[2026.12.10-18.12.07:620][525]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.10-18.12.07:902][525]LogUObjectHash: Compacting FUObjectHashTables data took   2.00ms
+[2026.12.10-18.12.07:927][525]LogSavePackage: Moving output files for package: /Game/FirstPerson/Lvl_FirstPerson
+[2026.12.10-18.12.07:928][525]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/Lvl_FirstPersonA2ACE1634AD1A709F475CE8A30389177.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Content/FirstPerson/Lvl_FirstPerson.umap'
+[2026.12.10-18.12.07:945][525]LogFileHelpers: Saving map 'Lvl_FirstPerson' took 0.116
+[2026.12.10-18.12.07:959][525]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/XS/1MMOIJL3OLWUZ5A5COEAXC
+[2026.12.10-18.12.07:960][525]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/1MMOIJL3OLWUZ5A5COEAXC8B427EFA48C98B0FDE74B3A83FE622F5.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/XS/1MMOIJL3OLWUZ5A5COEAXC.uasset'
+[2026.12.10-18.12.07:973][525]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/7Y/YKDQY1W9VCZJ5A4PYOGNDV
+[2026.12.10-18.12.07:975][525]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/YKDQY1W9VCZJ5A4PYOGNDV1FCD3BE446B05E1FDCE9F1A1FA3071E1.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/7Y/YKDQY1W9VCZJ5A4PYOGNDV.uasset'
+[2026.12.10-18.12.07:987][525]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/H4/PEV9BUUNJZ2TQ7PI28UET4
+[2026.12.10-18.12.07:989][525]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/PEV9BUUNJZ2TQ7PI28UET4D50DB418438490259D43FF92393474D9.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/H4/PEV9BUUNJZ2TQ7PI28UET4.uasset'
+[2026.12.10-18.12.08:004][525]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/XD/PI3TM7IBWXSIYRAERKY72Y
+[2026.12.10-18.12.08:004][525]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/PI3TM7IBWXSIYRAERKY72YEC1CFF7E492834A7636B03B96EDC7B18.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/XD/PI3TM7IBWXSIYRAERKY72Y.uasset'
+[2026.12.10-18.12.08:020][525]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/DC/QT8SP58IIJEW1IYVD3MT30
+[2026.12.10-18.12.08:021][525]LogSavePackage: Moving '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/QT8SP58IIJEW1IYVD3MT30B24E95B24BA2F1980CC33F95DF16A6B8.tmp' to '../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/DC/QT8SP58IIJEW1IYVD3MT30.uasset'
+[2026.12.10-18.12.08:063][525]LogFileHelpers: InternalPromptForCheckoutAndSave took 443.656 ms (total: 2.45 sec)
+[2026.12.10-18.12.08:293][525]LogContentValidation: Display: Starting to validate 6 assets
+[2026.12.10-18.12.08:293][525]LogContentValidation: Enabled validators:
+[2026.12.10-18.12.08:293][525]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.10-18.12.08:293][525]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.10-18.12.08:293][525]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.10-18.12.08:293][525]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.10-18.12.08:293][525]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.10-18.12.08:293][525]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.10-18.12.08:293][525]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.10-18.12.08:339][525]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/cyeda/OneDrive/Documents/GEA_fp/GEAfp/Saved/SourceControl/UncontrolledChangelists.json
